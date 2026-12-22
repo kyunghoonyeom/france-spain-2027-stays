@@ -2,194 +2,217 @@
 <html lang="ko">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <title>2027 남프랑스·바르셀로나 5인 숙소 심사 보고서</title>
+    <meta name="theme-color" content="#f1f1ed" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#101318" media="(prefers-color-scheme: dark)" />
+    <title>남프랑스·바르셀로나 13박 · 5인 숙소 플래너 (2027.01)</title>
     <meta
       name="description"
-      content="2027년 1월 남프랑스·바르셀로나 성인 5명 가족여행 숙소 190곳 전수 검토 및 Airbnb MCP 실시간 가격 반영 4인 전문 에이전트 3라운드 최종 랭킹"
+      content="2027년 1월 성인 5명 남프랑스·바르셀로나 13박 여행의 숙소 조합, 도시별 결선 숙소 비교, 기차·9인승 밴 이동 정보, 190곳 전체 후보를 한눈에 정리한 플래너"
     />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@600;700&display=swap"
       rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
     />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232a5687'/%3E%3Ctext x='16' y='21' font-family='system-ui,sans-serif' font-size='13' font-weight='700' fill='white' text-anchor='middle'%3EFS%3C/text%3E%3C/svg%3E" />
+    <link rel="preload" as="image" href="./assets/hero.webp" fetchpriority="high" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <nav class="site-nav" aria-label="섹션 바로가기">
-      <div class="container site-nav-inner">
-        <a class="brand" href="#top">2027 남프랑스·바르셀로나 5인 숙소</a>
-        <div class="nav-links">
-          <a href="#decisions">3대 전략 합의</a>
-          <a href="#rankings">도시별 최종 랭킹</a>
-          <a href="#portfolio">13박 조합 시뮬레이터</a>
-          <a href="#transport">기차 · 9인승 밴</a>
-          <a href="#explorer">전체 190곳 탐색기</a>
-        </div>
-      </div>
-    </nav>
+    <a class="skip-link" href="#main">본문 바로가기</a>
 
-    <header id="top" class="hero">
-      <div class="container">
-        <p class="hero-kicker">B안 미식·기차 코스 · 4인 에이전트 3라운드 토론 + Airbnb MCP 실시간 검증</p>
-        <h1>2027 남프랑스·바르셀로나 5인 숙소 심사 보고서</h1>
-        <p class="hero-sub">
-          기존 시트 95곳, 신규 발굴 77곳에 더해 전용 Airbnb MCP로 2027년 1월 성인 5인 실시간 EUR 총액과
-          매진 여부를 전수 검증(기존 56곳 점검 + 신규 18곳 추가, 총 190곳)해 4인 전문 비평가 위원단이 재심사한 최종 랭킹입니다.
-        </p>
-        <div class="hero-meta-grid">
-          <div class="meta-tile">
-            <span class="meta-label">검토 일정 (확정 4박 제외)</span>
-            <span class="meta-value">2027.01.17 ~ 01.30 · 5개 도시 13박</span>
-          </div>
-          <div class="meta-tile">
-            <span class="meta-label">여행 인원 &amp; 핵심 조건</span>
-            <span class="meta-value">성인 5명 · 정식 침대 우선 · 9인승 밴</span>
-          </div>
-          <div class="meta-tile">
-            <span class="meta-label">전수 검증 → 결선 토론</span>
-            <span class="meta-value">190곳 검증 → 예약가능 결선 42곳</span>
-          </div>
-          <div class="meta-tile">
-            <span class="meta-label">Airbnb MCP 실시간 검증</span>
-            <span class="meta-value">에어비앤비 74곳 중 36곳 실측 EUR 확정</span>
-          </div>
-        </div>
+    <header class="appbar">
+      <div class="wrap appbar-inner">
+        <a class="brand" href="#plan" aria-label="내 일정으로 이동">
+          <span class="brand-mark" aria-hidden="true">FS</span>
+          <span class="brand-text">
+            <strong>남프랑스 · 바르셀로나</strong>
+            <small>2027.01.17 – 01.30 · 성인 5명</small>
+          </span>
+        </a>
+        <nav class="viewnav" aria-label="주요 화면">
+          <a href="#plan" data-view-link="plan">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7" /></svg>
+            <span>내 일정</span>
+          </a>
+          <a href="#stays" data-view-link="stays">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V9l9-5 9 5v11M9 20v-6h6v6" /></svg>
+            <span>숙소 비교</span>
+          </a>
+          <a href="#move" data-view-link="move">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3" /><path d="M5 11h14M8 21l2-4M16 21l-2-4" /></svg>
+            <span>이동</span>
+          </a>
+          <a href="#all" data-view-link="all">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6" /><path d="m20 20-4.5-4.5" /></svg>
+            <span>전체 숙소</span>
+          </a>
+        </nav>
       </div>
     </header>
 
-    <main>
-      <section id="decisions" class="section" aria-labelledby="decisions-heading">
-        <div class="container">
-          <div class="section-head">
-            <h2 id="decisions-heading">4인 심사위원회 &amp; 3대 전략 합의</h2>
-            <p class="section-lead">Round 2 교차 반박과 Round 3 Airbnb MCP 실시간 가격 검증을 거쳐 핵심 쟁점 3건 모두 4:0 만장일치 합의에 도달했습니다.</p>
+    <main id="main">
+      <!-- ============ VIEW: 내 일정 ============ -->
+      <section id="view-plan" class="view" data-view="plan" aria-labelledby="plan-title">
+        <div class="hero">
+          <img class="hero-art" src="./assets/hero.webp" alt="" width="1297" height="707" fetchpriority="high" />
+          <div class="wrap hero-copy">
+            <h1 id="plan-title">바르셀로나에서 몽펠리에까지,<br />다섯 명이 편히 잘 숙소</h1>
+            <ul class="hero-facts" aria-label="여행 요약">
+              <li><strong>13박</strong><span>5개 도시</span></li>
+              <li><strong>5명</strong><span>정식 침대 우선</span></li>
+              <li><strong>190곳</strong><span>검토 → 결선 42곳</span></li>
+            </ul>
           </div>
-          <div id="critics-strip" class="critics-strip"></div>
-          <div id="decisions-grid" class="decisions-grid"></div>
         </div>
-      </section>
 
-      <section id="rankings" class="section" aria-labelledby="rankings-heading">
-        <div class="container">
-          <div class="section-head">
-            <h2 id="rankings-heading">도시별 최종 랭킹 &amp; 토론 하이라이트 (결선 42곳)</h2>
-            <p class="section-lead">매진·삭제가 확인된 기존 에어비앤비 7곳을 제외하고, 실시간 EUR 총액이 검증된 17개 에어비앤비와 Booking.com 본선작을 통합 채점했습니다.</p>
-          </div>
-          <div id="city-tabs" class="tabs-bar" role="tablist" aria-label="도시별 최종 랭킹"></div>
-          <div id="city-panels" class="tab-panels"></div>
-        </div>
-      </section>
-
-      <section id="portfolio" class="section" aria-labelledby="portfolio-heading">
-        <div class="container">
-          <div class="section-head">
-            <h2 id="portfolio-heading">13박 최종 조합 시뮬레이터 &amp; 예약 체크리스트</h2>
-            <p class="section-lead">종합 1위 조합(A안), Airbnb MCP 초가성비 실측 조합(C안, 13박 약 €2,415), 24h 프런트+프로방스 인생 마스 조합(B안)을 비교해 보세요.</p>
-          </div>
-          <div class="preset-bar" role="group" aria-label="추천 조합 프리셋">
-            <button type="button" class="btn preset-btn" id="preset-balanced" aria-pressed="true">🏆 A안 · 종합 1위 밸런스 최적</button>
-            <button type="button" class="btn preset-btn" id="preset-value" aria-pressed="false">💰 C안 · Airbnb MCP 초가성비 (약 €2,415)</button>
-            <button type="button" class="btn preset-btn" id="preset-safe" aria-pressed="false">🛡️ B안 · 24h 프런트 + 프로방스 마스</button>
-          </div>
-          <div id="portfolio-summary" class="portfolio-summary"></div>
-          <h3 style="font-family: var(--font-serif); font-size: 1.05rem; margin: 1.5rem 0 0.7rem;">예약 전 필수 확인 체크리스트</h3>
-          <ul id="prebooking-checklist" class="checklist"></ul>
-        </div>
-      </section>
-
-      <section id="transport" class="section" aria-labelledby="transport-heading">
-        <div class="container">
-          <div class="section-head">
-            <h2 id="transport-heading">기차 (5인 총액) · 9인승 자동 밴 편도 · 상위 숙소 정밀 점검</h2>
-            <p class="section-lead">Renfe 공식 5인 실시간 운임(4인 이상 25% 할인), SNCF/TER 규정, DiscoverCars 9인승 자동 밴 5일 편도 실측 견적 및 상위 숙소 침대·난방 실측 결과입니다.</p>
-          </div>
-          <div id="transport-root"></div>
-        </div>
-      </section>
-
-      <section id="explorer" class="section" aria-labelledby="explorer-heading">
-        <div class="container">
-          <div class="section-head">
-            <h2 id="explorer-heading">전체 190곳 숙소 탐색기 (기존 95 + 신규 77 + Airbnb MCP 실시간 18)</h2>
-            <p class="section-lead">Airbnb 74곳의 2027년 1월 실시간 EUR 총액과 매진·삭제 여부를 모두 반영했습니다. 키워드(예: 실시간, 단층, 엘리베이터, 무료 주차)로 바로 검색하세요.</p>
-          </div>
-          <div class="filter-bar">
-            <input
-              type="search"
-              id="filter-search"
-              class="filter-input"
-              placeholder="숙소명, 지역, 특징 검색 (예: 실시간, 단층, 프레스킬, 구항구, 엘리베이터)..."
-              aria-label="숙소 검색"
-            />
-            <select id="filter-city" class="filter-select" aria-label="도시 선택">
-              <option value="all">전체 도시 (190)</option>
-              <option value="barcelona">1. 바르셀로나 초반</option>
-              <option value="lyon">2. 리옹</option>
-              <option value="marseille">3. 마르세유 · 엑상</option>
-              <option value="avignon">4. 아비뇽 · 프로방스</option>
-              <option value="montpellier">5. 몽펠리에 · 카르카손</option>
-            </select>
-            <select id="filter-source" class="filter-select" aria-label="출처 선택">
-              <option value="all">전체 출처</option>
-              <option value="Airbnb MCP 실시간">Airbnb MCP 실시간 (18)</option>
-              <option value="기존 시트">기존 시트 (95)</option>
-              <option value="신규 발굴">신규 발굴 (77)</option>
-            </select>
-            <select id="filter-platform" class="filter-select" aria-label="플랫폼 선택">
-              <option value="all">전체 플랫폼</option>
-              <option value="Booking">Booking.com (116)</option>
-              <option value="Airbnb">Airbnb (74)</option>
-            </select>
-          </div>
-          <div class="filter-toggles">
-            <div class="toggle-group">
-              <label class="toggle-label">
-                <input type="checkbox" id="filter-hide-soldout" checked />
-                매진·삭제 에어비앤비 숨기기 (38곳)
+        <div class="wrap plan-layout">
+          <div class="plan-main">
+            <div class="block-head">
+              <h2>숙소 조합</h2>
+              <p>추천 조합을 고르거나, 도시별로 직접 바꿔보세요.</p>
+            </div>
+            <fieldset class="preset-group" id="preset-group">
+              <legend class="sr-only">추천 조합 선택</legend>
+              <label class="preset-card">
+                <input type="radio" name="preset" value="balanced" />
+                <span class="preset-tag">A안</span>
+                <strong>종합 1위 밸런스</strong>
+                <small>네 가지 기준 평균 최고점</small>
               </label>
-              <label class="toggle-label">
-                <input type="checkbox" id="filter-no-sofa" />
-                소파베드 불필요만 보기
+              <label class="preset-card">
+                <input type="radio" name="preset" value="value" />
+                <span class="preset-tag">C안</span>
+                <strong>가성비 실측</strong>
+                <small>13박 약 €2,415</small>
               </label>
-              <label class="toggle-label">
-                <input type="checkbox" id="filter-finalists-only" />
-                결선 42곳만 보기
+              <label class="preset-card">
+                <input type="radio" name="preset" value="safe" />
+                <span class="preset-tag">B안</span>
+                <strong>안심 · 이색</strong>
+                <small>24h 프런트 + 프로방스 마스</small>
+              </label>
+            </fieldset>
+
+            <ol id="itinerary" class="itinerary" aria-label="도시별 선택 숙소"></ol>
+          </div>
+
+          <aside class="plan-side" aria-label="조합 요약과 체크리스트">
+            <div id="plan-score" class="panel score-summary"></div>
+
+            <div class="panel">
+              <div class="panel-head">
+                <h2>예약 전 체크리스트</h2>
+                <span id="check-progress-label" class="muted-num">0/0</span>
+              </div>
+              <progress id="check-progress" max="1" value="0" aria-labelledby="check-progress-label"></progress>
+              <ul id="prebooking-checklist" class="checklist"></ul>
+            </div>
+          </aside>
+        </div>
+
+        <div class="wrap">
+          <div class="block-head">
+            <h2>이미 정해진 것</h2>
+            <p>심사위원 4명이 만장일치로 합의한 일정 원칙입니다.</p>
+          </div>
+          <div id="decisions" class="decisions"></div>
+        </div>
+      </section>
+
+      <!-- ============ VIEW: 숙소 비교 ============ -->
+      <section id="view-stays" class="view" data-view="stays" aria-labelledby="stays-title" hidden>
+        <div class="wrap view-head">
+          <h1 id="stays-title">도시별 결선 숙소</h1>
+          <p>도시를 고르고, 마음에 드는 숙소를 <strong>내 일정</strong>에 담으세요.</p>
+        </div>
+        <div class="city-switch-bar">
+          <div class="wrap">
+            <div id="city-switch" class="city-switch" role="tablist" aria-label="도시 선택"></div>
+          </div>
+        </div>
+        <div class="wrap">
+          <details class="legend">
+            <summary>점수는 어떻게 매겼나요?</summary>
+            <div id="critics" class="legend-grid"></div>
+          </details>
+          <div id="city-panel" role="tabpanel"></div>
+        </div>
+      </section>
+
+      <!-- ============ VIEW: 이동 ============ -->
+      <section id="view-move" class="view" data-view="move" aria-labelledby="move-title" hidden>
+        <div class="wrap view-head">
+          <h1 id="move-title">이동 · 교통</h1>
+          <p>5인 기차 운임과 9인승 자동 밴 편도 견적, 상위 숙소 실측 정보입니다.</p>
+        </div>
+        <div class="wrap" id="transport-root"></div>
+      </section>
+
+      <!-- ============ VIEW: 전체 숙소 ============ -->
+      <section id="view-all" class="view" data-view="all" aria-labelledby="all-title" hidden>
+        <div class="wrap view-head">
+          <h1 id="all-title">전체 후보 190곳</h1>
+          <p>검토한 모든 숙소를 검색하고 걸러볼 수 있습니다.</p>
+        </div>
+        <div class="wrap">
+          <div class="toolbar">
+            <label class="search-field">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6" /><path d="m20 20-4.5-4.5" /></svg>
+              <span class="sr-only">숙소 검색</span>
+              <input type="search" id="filter-search" placeholder="숙소명, 지역, 특징 (예: 엘리베이터, 무료 주차)…" autocomplete="off" />
+            </label>
+            <div class="toolbar-selects">
+              <label class="select-field">
+                <span class="sr-only">도시</span>
+                <select id="filter-city">
+                  <option value="all">모든 도시</option>
+                  <option value="barcelona">바르셀로나</option>
+                  <option value="lyon">리옹</option>
+                  <option value="marseille">마르세유 · 엑상</option>
+                  <option value="avignon">아비뇽 · 프로방스</option>
+                  <option value="montpellier">몽펠리에 · 카르카손</option>
+                </select>
+              </label>
+              <label class="select-field">
+                <span class="sr-only">플랫폼</span>
+                <select id="filter-platform">
+                  <option value="all">모든 플랫폼</option>
+                  <option value="Booking">Booking.com</option>
+                  <option value="Airbnb">Airbnb</option>
+                </select>
+              </label>
+              <label class="select-field">
+                <span class="sr-only">출처</span>
+                <select id="filter-source">
+                  <option value="all">모든 출처</option>
+                  <option value="기존 시트">기존 시트</option>
+                  <option value="신규 발굴">신규 발굴</option>
+                  <option value="Airbnb MCP 실시간">Airbnb 실시간 추가</option>
+                </select>
               </label>
             </div>
-            <span id="result-count" class="result-count">190곳 중 표시 중</span>
+            <div class="chip-row" role="group" aria-label="빠른 필터">
+              <label class="chip"><input type="checkbox" id="filter-finalists-only" />결선만</label>
+              <label class="chip"><input type="checkbox" id="filter-no-sofa" />소파베드 없이 5인</label>
+              <label class="chip"><input type="checkbox" id="filter-hide-soldout" checked />매진·삭제 숨기기</label>
+            </div>
           </div>
-
-          <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="stays-table-caption">
-            <table class="stays-table">
-              <caption id="stays-table-caption">2027 남프랑스·바르셀로나 5인 숙소 전체 후보 목록</caption>
-              <thead>
-                <tr>
-                  <th scope="col">숙소명</th>
-                  <th scope="col">구간</th>
-                  <th scope="col">출처</th>
-                  <th scope="col">위치 / 거리</th>
-                  <th scope="col">방 · 침대 구성</th>
-                  <th scope="col">소파베드</th>
-                  <th scope="col">평점 · 요금 메모</th>
-                  <th scope="col">특이사항</th>
-                  <th scope="col">바로가기</th>
-                </tr>
-              </thead>
-              <tbody id="stays-tbody"></tbody>
-            </table>
-          </div>
+          <p id="result-count" class="result-count" aria-live="polite"></p>
+          <ul id="stays-list" class="stay-list"></ul>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div class="container">
-        <p>2027 남프랑스·바르셀로나 5인 가족여행 숙소 비교 대시보드 · 개인 예약 주소 및 결제 정보는 공개 페이지에서 제외되었습니다.</p>
+      <div class="wrap">
+        <p>개인 예약 정보와 결제 정보는 이 공개 페이지에 포함되지 않습니다. 요금은 2026년 12월 조회 기준이며 변동될 수 있습니다.</p>
       </div>
     </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
     <script type="module" src="./app.js"></script>
   </body>
