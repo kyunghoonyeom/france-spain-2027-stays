@@ -48,10 +48,15 @@ const sourceTone = (src) =>
 
 let debateData = null;
 let transportData = null;
+let locationsData = null;
 let allStays = [];
 const finalistLookup = new Map();
 let currentPicks = {};
 let activeCityId = 'barcelona';
+let cityMap = null;
+let cityTileLayer = null;
+let cityMarkers = new Map();
+const darkSchemeMQ = window.matchMedia('(prefers-color-scheme: dark)');
 
 function loadSaved(key, fallback) {
   try {
@@ -297,11 +302,132 @@ function selectCity(cityId) {
   renderCityPanel(cityId);
 }
 
+function haversineKm(aLat, aLng, bLat, bLng) {
+  const R = 6371;
+  const rad = Math.PI / 180;
+  const dLat = (bLat - aLat) * rad;
+  const dLng = (bLng - aLng) * rad;
+  const h =
+    Math.sin(dLat / 2) ** 2 +
+    Math.cos(aLat * rad) * Math.cos(bLat * rad) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+
+function getTileUrl() {
+  return 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
+}
+
+function fitCityBounds(cityId, includeOutliers = false) {
+  if (!cityMap || !locationsData) return;
+  const city = getCity(cityId);
+  const lms = locationsData.landmarks?.[cityId] || [];
+  const station = lms[0];
+  const pts = [];
+
+  for (const f of city.finalists) {
+    const loc = locationsData.stays?.[f.name];
+    if (!loc) continue;
+    if (!includeOutliers && station && haversineKm(station.lat, station.lng, loc.lat, loc.lng) > 18) continue;
+    pts.push([loc.lat, loc.lng]);
+  }
+  for (const lm of lms) {
+    if (!includeOutliers && station && haversineKm(station.lat, station.lng, lm.lat, lm.lng) > 18) continue;
+    pts.push([lm.lat, lm.lng]);
+  }
+  if (pts.length === 1) cityMap.setView(pts[0], 14);
+  else if (pts.length > 1) cityMap.fitBounds(pts, { padding: [36, 36], maxZoom: 15 });
+}
+
+function makeStayPopup(city, f, loc) {
+  const picked = currentPicks[city.id] === f.id;
+  const gmapsUrl = `https://www.google.com/maps/search/?api=1&query=${loc.lat},${loc.lng}`;
+  return `
+    <div class="mpop">
+      <p class="mpop-meta">
+        <span class="rank-pill r${f.rank}">${f.rank}위</span>
+        <span>${esc(f.platform)}</span>
+        <span>${loc.precision === 'exact' ? '정확 위치' : '대략 위치'}</span>
+      </p>
+      <p class="mpop-title">${esc(f.name)}</p>
+      <p class="mpop-loc">${esc(f.location)}</p>
+      <p class="mpop-addr">${esc(loc.address)}</p>
+      <div class="mpop-actions">
+        <button type="button" class="btn btn-pick" data-map-pick="${esc(f.id)}" aria-pressed="${picked}">
+          ${picked ? '내 일정에 담김' : '내 일정에 담기'}
+        </button>
+        <a class="btn btn-ghost" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">요금 보기</a>
+        <a class="btn btn-ghost" href="${esc(gmapsUrl)}" target="_blank" rel="noopener noreferrer">Google 지도</a>
+      </div>
+    </div>`;
+}
+
+function renderCityMap(cityId) {
+  const wrap = document.getElementById('city-map-el');
+  if (!wrap || !locationsData || typeof L === 'undefined') return;
+
+  if (cityMap) {
+    cityMap.remove();
+    cityMap = null;
+    cityTileLayer = null;
+  }
+  cityMarkers = new Map();
+
+  const city = getCity(cityId);
+  cityMap = L.map(wrap, { scrollWheelZoom: false, zoomControl: true });
+  cityTileLayer = L.tileLayer(getTileUrl(), {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>',
+    maxZoom: 19,
+  }).addTo(cityMap);
+
+  const lms = locationsData.landmarks?.[cityId] || [];
+  for (const lm of lms) {
+    const icon = L.divIcon({
+      className: '',
+      html: `<div class="lm-pin${lm.kind === 'station' ? ' is-station' : ''}" title="${esc(lm.name)}"></div>`,
+      iconSize: [12, 12],
+      iconAnchor: [6, 6],
+    });
+    L.marker([lm.lat, lm.lng], { icon, zIndexOffset: -50 })
+      .addTo(cityMap)
+      .bindPopup(`<strong>${esc(lm.name)}</strong><br><span class="muted">${lm.kind === 'station' ? '주요 기차역' : '주요 명소'}</span>`);
+  }
+
+  for (const f of city.finalists) {
+    const loc = locationsData.stays?.[f.name];
+    if (!loc) continue;
+    const picked = currentPicks[cityId] === f.id;
+    const size = picked ? 32 : 28;
+    const icon = L.divIcon({
+      className: '',
+      html: `<div class="stay-pin${picked ? ' is-picked' : ''}${loc.precision === 'approx' ? ' is-approx' : ''}">${f.rank}</div>`,
+      iconSize: [size, size],
+      iconAnchor: [size / 2, size / 2],
+      popupAnchor: [0, -size / 2],
+    });
+    const marker = L.marker([loc.lat, loc.lng], { icon, zIndexOffset: picked ? 500 : 100 - f.rank })
+      .addTo(cityMap)
+      .bindPopup(() => makeStayPopup(city, f, loc));
+    cityMarkers.set(f.id, marker);
+  }
+
+  fitCityBounds(cityId, false);
+  setTimeout(() => cityMap && cityMap.invalidateSize(), 120);
+}
+
+function focusStayOnMap(stayId) {
+  const marker = cityMarkers.get(stayId);
+  if (!marker || !cityMap) return;
+  document.querySelector('.map-card')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  cityMap.setView(marker.getLatLng(), Math.max(cityMap.getZoom(), 15), { animate: true });
+  setTimeout(() => marker.openPopup(), 260);
+}
+
 function renderFinalistCard(city, f) {
   const picked = currentPicks[city.id] === f.id;
   const avg = avgScore(f.scores);
+  const loc = locationsData?.stays?.[f.name];
   return `
-    <article class="fcard${picked ? ' is-picked' : ''}">
+    <article class="fcard${picked ? ' is-picked' : ''}" id="fcard-${esc(f.id)}">
       <div class="fcard-rank r${f.rank}" aria-label="${f.rank}위">${f.rank}</div>
       <div class="fcard-body">
         <p class="tags">
@@ -322,6 +448,7 @@ function renderFinalistCard(city, f) {
         <button type="button" class="btn btn-pick" data-pick="${esc(f.id)}" aria-pressed="${picked}">
           ${picked ? '<span class="ico ico-check" aria-hidden="true"></span> 내 일정에 담김' : '내 일정에 담기'}
         </button>
+        ${loc ? `<button type="button" class="btn btn-ghost" data-focus-map="${esc(f.id)}"><span class="ico ico-pin" aria-hidden="true"></span> 지도에서 보기</button>` : ''}
         <a class="btn btn-ghost" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">5인 요금 보기 <span class="ico ico-ext" aria-hidden="true"></span></a>
       </div>
     </article>`;
@@ -334,6 +461,15 @@ function renderCityPanel(cityId) {
   panel.setAttribute('aria-labelledby', `tab-${cityId}`);
   const { range, nights } = parseDates(city.dates);
 
+  const lms = locationsData?.landmarks?.[cityId] || [];
+  const station = lms[0];
+  const hasOutlier =
+    station &&
+    city.finalists.some((f) => {
+      const loc = locationsData?.stays?.[f.name];
+      return loc && haversineKm(station.lat, station.lng, loc.lat, loc.lng) > 18;
+    });
+
   panel.innerHTML = `
     <div class="city-intro">
       <div>
@@ -342,6 +478,25 @@ function renderCityPanel(cityId) {
       </div>
     </div>
     <p class="callout" data-type="${esc(city.alertType)}"><span class="ico ico-${city.alertType === 'info' ? 'info' : 'alert'}" aria-hidden="true"></span><span>${esc(city.alert)}</span></p>
+    ${
+      locationsData
+        ? `<div class="map-card">
+            <div class="map-bar">
+              <div class="map-legend">
+                <span><i class="mleg-dot is-picked"></i>내 일정</span>
+                <span><i class="mleg-dot"></i>정확 위치</span>
+                <span><i class="mleg-dot is-approx"></i>Airbnb 대략</span>
+                <span><i class="mleg-dot is-lm"></i>역·명소</span>
+              </div>
+              <div class="map-actions">
+                <button type="button" class="btn btn-ghost btn-sm" data-map-fit="main">중심 맞춤</button>
+                ${hasOutlier ? '<button type="button" class="btn btn-ghost btn-sm" data-map-fit="all">전체 보기</button>' : ''}
+              </div>
+            </div>
+            <div id="city-map-el" class="city-map" role="region" aria-label="${esc(city.name)} 결선 숙소 지도"></div>
+          </div>`
+        : ''
+    }
     <div class="fcard-list">${city.finalists.map((f) => renderFinalistCard(city, f)).join('')}</div>
     <div class="more">
       <details>
@@ -364,6 +519,8 @@ function renderCityPanel(cityId) {
         </ul>
       </details>
     </div>`;
+
+  if (locationsData) renderCityMap(cityId);
 }
 
 /* ---------------- VIEW: move ---------------- */
@@ -587,14 +744,16 @@ function route() {
 /* ---------------- init ---------------- */
 
 async function init() {
-  const [debateRes, staysRes, transportRes] = await Promise.all([
+  const [debateRes, staysRes, transportRes, locRes] = await Promise.all([
     fetch('./data/debate.json'),
     fetch('./data/all_stays.json'),
     fetch('./data/transport.json'),
+    fetch('./data/locations.json'),
   ]);
   debateData = await debateRes.json();
   allStays = await staysRes.json();
   transportData = transportRes.ok ? await transportRes.json() : null;
+  locationsData = locRes.ok ? await locRes.json() : null;
 
   for (const city of debateData.cities) {
     for (const f of city.finalists) finalistLookup.set(normUrlKey(f.url, f.name), f);
@@ -623,9 +782,24 @@ async function init() {
   });
 
   document.getElementById('city-panel').addEventListener('click', (e) => {
-    const btn = e.target.closest('[data-pick]');
-    if (!btn) return;
-    setPick(activeCityId, btn.dataset.pick, { announce: true });
+    const pickBtn = e.target.closest('[data-pick], [data-map-pick]');
+    if (pickBtn) {
+      setPick(activeCityId, pickBtn.dataset.pick || pickBtn.dataset.mapPick, { announce: true });
+      return;
+    }
+    const focusBtn = e.target.closest('[data-focus-map]');
+    if (focusBtn) {
+      focusStayOnMap(focusBtn.dataset.focusMap);
+      return;
+    }
+    const fitBtn = e.target.closest('[data-map-fit]');
+    if (fitBtn) {
+      fitCityBounds(activeCityId, fitBtn.dataset.mapFit === 'all');
+    }
+  });
+
+  darkSchemeMQ.addEventListener?.('change', () => {
+    if (cityTileLayer) cityTileLayer.setUrl(getTileUrl());
   });
 
   window.addEventListener('hashchange', route);

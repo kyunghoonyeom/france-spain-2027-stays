@@ -1,0 +1,353 @@
+{
+  "updatedAt": "2026-12-22",
+  "stays": {
+    "Cosmo Apartments Sants": {
+      "lat": 41.37737,
+      "lng": 2.13856,
+      "precision": "exact",
+      "address": "Passeig de Sant Antoni 30, 08014 Barcelona, Spain"
+    },
+    "Occidental Barcelona 1929 (4★)": {
+      "lat": 41.37516,
+      "lng": 2.14769,
+      "precision": "exact",
+      "address": "Carrer de la Creu Coberta 20-22, 08014 Barcelona, Spain"
+    },
+    "Aspasios Sagrada Familia Apartments, 3 bedrooms": {
+      "lat": 41.40653,
+      "lng": 2.17142,
+      "precision": "approx",
+      "address": "Airbnb 대략 위치 (예약 후 상세 주소 공개)"
+    },
+    "Cozy apartments Plaza España, 3 bedrooms": {
+      "lat": 41.37953,
+      "lng": 2.1466,
+      "precision": "approx",
+      "address": "Airbnb 대략 위치 (예약 후 상세 주소 공개)"
+    },
+    "08028 Apartments": {
+      "lat": 41.3835,
+      "lng": 2.13106,
+      "precision": "exact",
+      "address": "Carrer de Can Bruixa 6-8, 08028 Barcelona, Spain"
+    },
+    "Inside Barcelona Apartments Sants": {
+      "lat": 41.37704,
+      "lng": 2.13832,
+      "precision": "exact",
+      "address": "Carrer de Riego 39, 08014 Barcelona, Spain"
+    },
+    "Apartments Corsega by Stay Unique": {
+      "lat": 41.3851,
+      "lng": 2.1443,
+      "precision": "approx",
+      "address": "Airbnb 대략 위치 (예약 후 상세 주소 공개)"
+    },
+    "Catalonia Roma": {
+      "lat": 41.38194,
+      "lng": 2.14596,
+      "precision": "exact",
+      "address": "Avinguda de Roma 31, 08029 Barcelona, Spain"
+    },
+    "Abba Sants (4★)": {
+      "lat": 41.38258,
+      "lng": 2.14008,
+      "precision": "exact",
+      "address": "Carrer de Numància 32, 08029 Barcelona, Spain"
+    },
+    "Beautiful 3BR Apt in Lyon Center": {
+      "lat": 45.76748,
+      "lng": 4.83213,
+      "precision": "exact",
+      "address": "18 Rue d'Algérie, 69001 Lyon, France"
+    },
+    "LUGDUN'HOME - Terreaux \"Saône side\"": {
+      "lat": 45.7673,
+      "lng": 4.8309,
+      "precision": "approx",
+      "address": "Airbnb 대략 위치 (예약 후 상세 주소 공개)"
+    },
+    "Staycity Aparthotels Lyon Rue Garibaldi": {
+      "lat": 45.74549,
+      "lng": 4.84954,
+      "precision": "exact",
+      "address": "40 Rue Camille Roy, 69007 Lyon, France"
+    },
+    "Beautiful 120 m2 apartment in Lyon": {
+      "lat": 45.7572,
+      "lng": 4.8428,
+      "precision": "approx",
+      "address": "Airbnb 대략 위치 (예약 후 상세 주소 공개)"
+    },
+    "Florian's Apartments, Le Mazenod D'Antan": {
+      "lat": 45.7589,
+      "lng": 4.8506,
+      "precision": "approx",
+      "address": "Airbnb 대략 위치 (예약 후 상세 주소 공개)"
+    },
+    "La Suite Terreaux": {
+      "lat": 45.76704,
+      "lng": 4.83056,
+      "precision": "exact",
+      "address": "2 Rue d'Algérie, 69001 Lyon, France"
+    },
+    "Nemea Appart Hotel So Cloud Part-Dieu (4★)": {
+      "lat": 45.75773,
+      "lng": 4.8575,
+      "precision": "exact",
+      "address": "53 Rue Desaix, 69003 Lyon, France"
+    },
+    "Le Balcon du Vieux-Port": {
+      "lat": 43.29389,
+      "lng": 5.37442,
+      "precision": "exact",
+      "address": "1 Cours Jean Ballard, 13001 Marseille, France"
+    },
+    "La Résidence Du Vieux Port (4★)": {
+      "lat": 43.29656,
+      "lng": 5.37275,
+      "precision": "exact",
+      "address": "18 Quai du Port, 13002 Marseille, France"
+    },
+    "Staycity Aparthotels Marseille Centre Vieux Port": {
+      "lat": 43.3005,
+      "lng": 5.37478,
+      "precision": "exact",
+      "address": "4 Place Pierre Bertas, 13001 Marseille, France"
+    },
+    "Magnificent Marseille 3-bedroom penthouse": {
+      "lat": 43.30191,
+      "lng": 5.38205,
+      "precision": "exact",
+      "address": "4 Boulevard Voltaire, 13001 Marseille, France"
+    },
+    "The shadow of the Old Port, spacious apartment": {
+      "lat": 43.29579,
+      "lng": 5.37415,
+      "precision": "approx",
+      "address": "Airbnb 대략 위치 (예약 후 상세 주소 공개)"
+    },
+    "Loft with character 50 m from the old port": {
+      "lat": 43.29471,
+      "lng": 5.37512,
+      "precision": "approx",
+      "address": "Airbnb 대략 위치 (예약 후 상세 주소 공개)"
+    },
+    "Villa with heated pool near Avignon": {
+      "lat": 43.9772,
+      "lng": 4.7939,
+      "precision": "approx",
+      "address": "Airbnb 대략 위치 (예약 후 상세 주소 공개)"
+    },
+    "La Casa Di Marco - Villa with Pool & A/C": {
+      "lat": 43.9744,
+      "lng": 4.79228,
+      "precision": "approx",
+      "address": "Airbnb 대략 위치 (예약 후 상세 주소 공개)"
+    },
+    "Mas La Caly": {
+      "lat": 43.94073,
+      "lng": 4.90388,
+      "precision": "approx",
+      "address": "Airbnb 대략 위치 (예약 후 상세 주소 공개)"
+    },
+    "CeCCano – Spacious and Comfortable – Free Pkg": {
+      "lat": 43.9465,
+      "lng": 4.8073,
+      "precision": "approx",
+      "address": "Airbnb 대략 위치 (예약 후 상세 주소 공개)"
+    },
+    "Mas de Capelou (17세기 마스)": {
+      "lat": 43.98139,
+      "lng": 4.84361,
+      "precision": "exact",
+      "address": "1336 Chemin des Poiriers, 84000 Avignon, France"
+    },
+    "La petite bastide de trevouse, 4 stars": {
+      "lat": 43.9682,
+      "lng": 4.939,
+      "precision": "approx",
+      "address": "Airbnb 대략 위치 (예약 후 상세 주소 공개)"
+    },
+    "L'Élégant - A/C - Free parking - 5BR/5BA": {
+      "lat": 43.9444,
+      "lng": 4.8028,
+      "precision": "approx",
+      "address": "Airbnb 대략 위치 (예약 후 상세 주소 공개)"
+    },
+    "Maison 3 Chambres - Terrasse - Climatisation": {
+      "lat": 43.94676,
+      "lng": 4.81219,
+      "precision": "exact",
+      "address": "70 Rue Philonarde, 84000 Avignon, France"
+    },
+    "Appartement 3 pièces Avignon Parking privé": {
+      "lat": 43.94124,
+      "lng": 4.7985,
+      "precision": "exact",
+      "address": "2B Avenue Eisenhower, 84000 Avignon, France"
+    },
+    "Large apartment with AC, terrace and parking": {
+      "lat": 43.61443,
+      "lng": 3.8684,
+      "precision": "exact",
+      "address": "16 Rue du Dahlia, 34000 Montpellier, France"
+    },
+    "Hôtel Oceania Le Métropole (4★)": {
+      "lat": 43.60654,
+      "lng": 3.88051,
+      "precision": "exact",
+      "address": "3 Rue du Clos René, 34000 Montpellier, France"
+    },
+    "Best Western Plus Comedie Saint Roch": {
+      "lat": 43.60532,
+      "lng": 3.88087,
+      "precision": "exact",
+      "address": "8 Rue Jules Ferry, 34000 Montpellier, France"
+    },
+    "Appartement Premium 4 Stars - Antigone": {
+      "lat": 43.60686,
+      "lng": 3.89111,
+      "precision": "exact",
+      "address": "36 Avenue Jacques Cartier, 34000 Montpellier, France"
+    },
+    "A spacious modern setting in Coeur de Ville": {
+      "lat": 43.6095,
+      "lng": 3.8782,
+      "precision": "approx",
+      "address": "Airbnb 대략 위치 (예약 후 상세 주소 공개)"
+    },
+    "Le Belvédère – Luxury, 3 Bedrooms, A/C, Parking": {
+      "lat": 43.6033,
+      "lng": 3.8626,
+      "precision": "approx",
+      "address": "Airbnb 대략 위치 (예약 후 상세 주소 공개)"
+    },
+    "[카르카손 1박] Le Logis des Remparts (성채 내부)": {
+      "lat": 43.20811,
+      "lng": 2.3641,
+      "precision": "exact",
+      "address": "3 Rue du Moulin d'Avar, 11000 Carcassonne, France"
+    },
+    "Sleep-in-Montpellier/Central/5ch/St Roch station": {
+      "lat": 43.604,
+      "lng": 3.87629,
+      "precision": "approx",
+      "address": "Airbnb 대략 위치 (예약 후 상세 주소 공개)"
+    },
+    "[카르카손 1박] Hôtel Le Donjon (4★, 성채 내부)": {
+      "lat": 43.20639,
+      "lng": 2.36353,
+      "precision": "exact",
+      "address": "2 Rue du Comte Roger, 11000 Carcassonne, France"
+    },
+    "Aparthotel Adagio access Montpellier Centre": {
+      "lat": 43.60167,
+      "lng": 3.89205,
+      "precision": "exact",
+      "address": "40 Avenue du Petit Train, 34000 Montpellier, France"
+    },
+    "[엑상 비교] Le Aix Rotonde Mirabeau": {
+      "lat": 43.52565,
+      "lng": 5.44245,
+      "precision": "approx",
+      "address": "Allées Provençales · 라 로통드 도보 4분 (Aix-en-Provence)"
+    }
+  },
+  "landmarks": {
+    "barcelona": [
+      {
+        "name": "산츠역 (Barcelona-Sants)",
+        "lat": 41.37909,
+        "lng": 2.14011,
+        "kind": "station"
+      },
+      {
+        "name": "에스파냐 광장",
+        "lat": 41.37509,
+        "lng": 2.14908,
+        "kind": "landmark"
+      },
+      {
+        "name": "사그라다 파밀리아",
+        "lat": 41.40363,
+        "lng": 2.17436,
+        "kind": "landmark"
+      }
+    ],
+    "lyon": [
+      {
+        "name": "파르디외역 (Part-Dieu)",
+        "lat": 45.76056,
+        "lng": 4.85942,
+        "kind": "station"
+      },
+      {
+        "name": "테로 광장 (Terreaux)",
+        "lat": 45.76765,
+        "lng": 4.83349,
+        "kind": "landmark"
+      },
+      {
+        "name": "벨쿠르 광장",
+        "lat": 45.75781,
+        "lng": 4.83201,
+        "kind": "landmark"
+      }
+    ],
+    "marseille": [
+      {
+        "name": "생샤를역 (Saint-Charles)",
+        "lat": 43.3027,
+        "lng": 5.38067,
+        "kind": "station"
+      },
+      {
+        "name": "구항구 (Vieux-Port)",
+        "lat": 43.2951,
+        "lng": 5.37444,
+        "kind": "landmark"
+      },
+      {
+        "name": "엑상프로방스 라 로통드",
+        "lat": 43.52635,
+        "lng": 5.44538,
+        "kind": "landmark"
+      }
+    ],
+    "avignon": [
+      {
+        "name": "아비뇽 중앙역",
+        "lat": 43.94193,
+        "lng": 4.80539,
+        "kind": "station"
+      },
+      {
+        "name": "교황청 (Palais des Papes)",
+        "lat": 43.95081,
+        "lng": 4.80756,
+        "kind": "landmark"
+      }
+    ],
+    "montpellier": [
+      {
+        "name": "생로슈역 (Saint-Roch)",
+        "lat": 43.60474,
+        "lng": 3.88069,
+        "kind": "station"
+      },
+      {
+        "name": "코메디 광장",
+        "lat": 43.60852,
+        "lng": 3.87946,
+        "kind": "landmark"
+      },
+      {
+        "name": "카르카손 성채",
+        "lat": 43.2066,
+        "lng": 2.36386,
+        "kind": "landmark"
+      }
+    ]
+  }
+}

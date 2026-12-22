@@ -97,6 +97,7 @@ button, input, select { font: inherit; color: inherit; }
   --i-info: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 11v6M12 7.5h.01'/%3E%3C/svg%3E");
   --i-plus: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E");
   --i-help: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.4M12 17h.01'/%3E%3C/svg%3E");
+  --i-pin: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21s-6.5-5.6-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21Z'/%3E%3Ccircle cx='12' cy='10.5' r='2.4'/%3E%3C/svg%3E");
 }
 /* Authored SVG icons (one stroke family), tinted with currentColor */
 .ico {
@@ -112,6 +113,7 @@ button, input, select { font: inherit; color: inherit; }
 .ico-info { --i: var(--i-info); }
 .ico-plus { --i: var(--i-plus); }
 .ico-help { --i: var(--i-help); }
+.ico-pin { --i: var(--i-pin); }
 
 .sr-only {
   position: absolute !important;
@@ -888,6 +890,107 @@ progress::-moz-progress-bar { background: var(--olive); border-radius: 99px; }
   transition: opacity 0.2s var(--ease), translate 0.25s var(--ease);
 }
 .toast.is-on { opacity: 1; translate: -50% 0; }
+
+/* ---------------- Interactive city map ---------------- */
+
+.map-card {
+  margin: 1rem 0 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-1);
+}
+.map-bar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 1rem;
+  padding: 0.65rem 0.95rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.78rem; color: var(--ink-2);
+}
+.map-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.9rem; }
+.map-legend span { display: inline-flex; align-items: center; gap: 0.35rem; white-space: nowrap; }
+.mleg-dot {
+  width: 11px; height: 11px; border-radius: 50%; flex: none;
+  background: var(--accent); border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--accent);
+}
+.mleg-dot.is-picked { background: var(--olive); box-shadow: 0 0 0 1px var(--olive); }
+.mleg-dot.is-approx { background: var(--surface); border: 2px dashed var(--accent); box-shadow: none; }
+.mleg-dot.is-lm { width: 9px; height: 9px; border-radius: 2px; rotate: 45deg; background: var(--ink-2); border: 1.5px solid var(--surface); box-shadow: 0 0 0 1px var(--ink-3); }
+.map-actions { display: flex; align-items: center; gap: 0.4rem; }
+.city-map {
+  width: 100%; height: 360px;
+  background: var(--bg-deep);
+  z-index: 1;
+}
+.city-map .leaflet-tile-pane {
+  filter: saturate(0.72) brightness(1.01) contrast(0.96);
+}
+@media (prefers-color-scheme: dark) {
+  .city-map .leaflet-tile-pane {
+    filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.88) saturate(0.55);
+  }
+  .stay-pin:not(.is-approx),
+  .stay-pin.is-picked { color: var(--bg); }
+}
+@media (max-width: 640px) {
+  .city-map { height: 280px; }
+}
+
+.stay-pin {
+  display: grid; place-items: center;
+  width: 28px; height: 28px; border-radius: 50%;
+  background: var(--accent); color: #fff;
+  font-family: var(--font); font-size: 0.78rem; font-weight: 800; line-height: 1;
+  border: 2px solid var(--surface);
+  box-shadow: 0 2px 6px rgb(16 24 40 / 0.28);
+  transition: transform 0.15s var(--ease);
+}
+.stay-pin:hover { transform: scale(1.12); }
+.stay-pin.is-approx {
+  background: var(--surface); color: var(--accent);
+  border: 2.5px dashed var(--accent);
+}
+.stay-pin.is-picked {
+  width: 32px; height: 32px;
+  background: var(--olive); color: #fff;
+  border: 2.5px solid var(--surface);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--olive) 28%, transparent), 0 3px 10px rgb(16 24 40 / 0.3);
+}
+.stay-pin.is-picked.is-approx {
+  background: var(--olive); color: #fff; border-style: solid;
+}
+
+.lm-pin {
+  width: 12px; height: 12px; border-radius: 2px; rotate: 45deg;
+  background: var(--ink); border: 2px solid var(--surface);
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.3);
+}
+.lm-pin.is-station { background: var(--c-logistics); }
+
+/* Match Leaflet popups & controls to theme tokens */
+.leaflet-container { font-family: var(--font); }
+.leaflet-popup-content-wrapper {
+  background: var(--surface); color: var(--ink);
+  border-radius: 12px; border: 1px solid var(--line);
+  box-shadow: var(--shadow-2);
+}
+.leaflet-popup-tip { background: var(--surface); }
+.leaflet-popup-content { margin: 12px 14px; font-size: 0.84rem; line-height: 1.45; min-width: 210px; }
+.mpop-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; margin-bottom: 0.3rem; font-size: 0.72rem; color: var(--ink-3); }
+.mpop-title { font-size: 0.94rem; font-weight: 750; letter-spacing: -0.02em; margin: 0 0 0.2rem; color: var(--ink); }
+.mpop-loc { font-size: 0.78rem; color: var(--ink-2); margin: 0 0 0.3rem; }
+.mpop-addr { font-size: 0.72rem; color: var(--ink-3); margin: 0 0 0.65rem; }
+.mpop-actions { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.mpop-actions .btn { min-height: 30px; padding: 0.25rem 0.65rem; font-size: 0.76rem; border-radius: 8px; }
+.leaflet-control-zoom a {
+  background: var(--surface) !important; color: var(--ink) !important;
+  border-color: var(--line) !important;
+}
+.leaflet-control-attribution {
+  background: color-mix(in srgb, var(--surface) 80%, transparent) !important;
+  color: var(--ink-3) !important; font-size: 10px !important;
+}
+.leaflet-control-attribution a { color: var(--ink-2) !important; }
 
 /* View entrance */
 @media (prefers-reduced-motion: no-preference) {
