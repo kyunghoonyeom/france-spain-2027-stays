@@ -1,0 +1,242 @@
+{
+  "updatedAt": "2026-12-22",
+  "summaryCards": [
+    {
+      "label": "1/19 바르셀로나→리옹 직통 AVE",
+      "value": "5인 €206.25 ~ €292.50",
+      "note": "Renfe 공식 실측 · 4인 이상 25% 자동 할인(4 o más) · 잔여석 확인됨"
+    },
+    {
+      "label": "1/25~29 9인승 자동 밴 (5일 편도)",
+      "value": "€351~€353 (완전자차 €476~€478)",
+      "note": "DiscoverCars 실측 · 마르세유 픽업→몽펠리에 반납 · 편도비 포함"
+    },
+    {
+      "label": "당일치기 TER (본 · 카시스)",
+      "value": "현장/앱 당일 구매 가능",
+      "note": "본 왕복 약 €44/인 · 카시스 왕복 약 €16.8/인 (지정석 없음)"
+    },
+    {
+      "label": "핵심 주의 2건",
+      "value": "IDP 필수 · 몽펠리에 18시 마감",
+      "note": "한국 1949 제네바 국제면허 + 실물 신용카드(€500) · 반납 17시 권장"
+    }
+  ],
+  "trains": [
+    {
+      "id": "tr-bcn-lyo",
+      "priority": "최우선 (하루 1편 · 실시간 확인)",
+      "badgeType": "olive",
+      "route": "1/19(화) 바르셀로나 산츠 → 리옹 파르디외",
+      "train": "Renfe AVE 09737 (직통 · 5시간 6분)",
+      "times": "08:14 출발 → 13:20 도착",
+      "status": "성인 5명 잔여석 예약 가능 (venta.renfe.com 실측)",
+      "fares": [
+        {
+          "name": "Básico (4 o más 25% 할인)",
+          "totalEur": "€206.25",
+          "perPax": "€41.25/인 (정가 €55)",
+          "rules": "일반석 · 변경 불가 · 환불 불가 · 수하물 3개(25kg)"
+        },
+        {
+          "name": "Elige Confort (4 o más 25% 할인) ★가성비 추천",
+          "totalEur": "€221.25",
+          "perPax": "€44.25/인 (정가 €59)",
+          "rules": "XL Confort 넓은 좌석! 기본석과 5인 총 €15 차이 (4 o más 변경·취소 규정 결제 전 확인)"
+        },
+        {
+          "name": "Elige (4 o más 25% 할인)",
+          "totalEur": "€240.00",
+          "perPax": "€48.00/인 (정가 €64)",
+          "rules": "일반석 · 취소 시 70% 환불(수수료 30%) · 좌석지정 €5"
+        },
+        {
+          "name": "Prémium (4 o más 25% 할인) ★어르신 쾌적 추천",
+          "totalEur": "€292.50",
+          "perPax": "€58.50/인 (정가 €78)",
+          "rules": "XL Confort + 무료 변경 + 95% 환불(수수료 5%) + 좌석지정·라운지·기내식/음료 포함"
+        }
+      ],
+      "tip": "성인 5명 장거리(5시간 6분)이므로 5인 합계 €15만 추가되는 Elige Confort(€221.25) 또는 무료변경·95% 환불·기내식까지 포함된 Prémium(€292.50)이 압도적으로 유리합니다.",
+      "url": "https://www.renfe.com/es/en/inspirate/rutas/barcelona-lyon"
+    },
+    {
+      "id": "tr-lyo-mrs",
+      "priority": "오전~낮 직통 다수 (SNCF 공식 확인)",
+      "badgeType": "cobalt",
+      "route": "1/22(금) 리옹 파르디외 → 마르세유 생샤를",
+      "train": "SNCF TGV INOUI / OUIGO (직통 · 약 1시간 40분)",
+      "times": "오전~낮 시간대 매시간 직통 운행 (08:00~13:30 다수)",
+      "status": "자동화 봇 차단(403)으로 실시간 5인 총액은 SNCF Connect/Trainline 직접 조회 필요 (Trainline 1/22 최저가 미리보기 1인 €10~)",
+      "fares": [
+        {
+          "name": "TGV INOUI Seconde (2등석) ★추천",
+          "totalEur": "직접 조회 (통상 5인 €95~€220)",
+          "perPax": "€19~€44/인대",
+          "rules": "출발 7일 전까지 무료 변경·전액 환불 · 출발 6일 전~출발 전 €19/인 수수료 · 대형 캐리어 포함"
+        },
+        {
+          "name": "TGV INOUI Première (1등석)",
+          "totalEur": "직접 조회 (통상 5인 €145~€300)",
+          "perPax": "€29~€60/인대",
+          "rules": "동일 무료 변경·환불(7일 전) · 넓은 1+2 배열 좌석"
+        },
+        {
+          "name": "OUIGO (저가 TGV)",
+          "totalEur": "최저 €10~/인 + 수하물 €5/개",
+          "perPax": "기본 €10~ + 대형짐 €5",
+          "rules": "환불 불가 · 변경 수수료 €19/인 + 차액 · 대형 캐리어 5개 추가 옵션 필수 & 30분 전 탑승 마감"
+        }
+      ],
+      "tip": "대형 캐리어 5개와 부모님·이모 동행을 고려하면 수하물 제한과 환불 불가 리스크가 있는 OUIGO보다 출발 7일 전까지 무료 환불되는 TGV INOUI(오전 10~11시대)를 강력 추천합니다.",
+      "url": "https://www.sncf-connect.com/en-en/train/route/lyon/marseille"
+    },
+    {
+      "id": "tr-mpl-bcn",
+      "priority": "16:28 오후 직통 기본안",
+      "badgeType": "amber",
+      "route": "1/30(토) 몽펠리에 생로크 → 바르셀로나 산츠",
+      "train": "Renfe AVE / SNCF TGV INOUI (직통 · 약 2시간 55분~3시간 2분)",
+      "times": "오전 09:34→12:36 (3h02m) vs 오후 16:28→19:23 (2h55m, 기본안) / 18:19→21:35",
+      "status": "자동화 봇 차단/포털 공백으로 5인 실시간 총액은 Renfe·SNCF 직접 조회 필요 (Renfe 1/30 캘린더 최저가 1인 €29~)",
+      "fares": [
+        {
+          "name": "16:28 → 19:23 직통 (기본안 · 2h 55m) ★추천",
+          "totalEur": "직접 조회 (Renfe 4 o más 적용 시 25% 할인)",
+          "perPax": "€29~€65/인대",
+          "rules": "바르셀로나 숙소 체크인(16:00 이후)과 완벽 일치 → 도착 후 짐 보관 불필요! 단 몽펠리에 11:00~16:00 짐 보관(호텔 프런트 또는 Nannybag) 필요"
+        },
+        {
+          "name": "09:34 → 12:36 직통 (오전 대안 · 3h 02m)",
+          "totalEur": "직접 조회 (통상 오후편과 유사)",
+          "perPax": "€29~€65/인대",
+          "rules": "몽펠리에 짐 보관 불필요하나 바르셀로나 산츠역 도착(12:36) 후 16:00 체크인까지 3시간 반 산츠역 유료 짐 보관 필요"
+        }
+      ],
+      "tip": "16:28 열차가 Renfe AVE 편성이라면 1/19과 마찬가지로 4인 이상 25% 할인(4 o más)이 자동 적용됩니다. 몽펠리에 숙소를 Oceania 호텔로 잡으면 무료 짐 보관 후 여유롭게 16:28 탑승 가능합니다.",
+      "url": "https://www.renfe.com/es/en/inspirate/rutas/montpellier-barcelona"
+    },
+    {
+      "id": "tr-daytrips",
+      "priority": "당일치기 TER (현장 구매 가능)",
+      "badgeType": "neutral",
+      "route": "1/21 리옹↔본(Beaune) · 1/24 마르세유↔카시스(Cassis)",
+      "train": "SNCF TER 지역열차 (자유석 · 매진 없음)",
+      "times": "리옹↔본 일 19편(약 1h45m) · 마르세유↔카시스 일 30편(약 22분)",
+      "status": "당일 역 창구·발권기·SNCF Connect 앱에서 정가로 즉시 구매 가능",
+      "fares": [
+        {
+          "name": "1/21 리옹 파르디외 ↔ 본(Beaune) 왕복",
+          "totalEur": "5인 왕복 약 €220~€240",
+          "perPax": "편도 약 €22~€24/인",
+          "rules": "TER 자유석 · 사전 예약 불필요 · 당일 날씨 보고 안시/본 유연 선택 가능"
+        },
+        {
+          "name": "1/24 마르세유 생샤를 ↔ 카시스(Cassis) 왕복",
+          "totalEur": "5인 왕복 약 €84",
+          "perPax": "편도 €8.40/인 정가",
+          "rules": "TER 22분 소요 · 주의: 카시스역은 항구에서 3km 언덕 위 → 역 앞 Marcouline 셔틀버스 또는 택시 2대 연계 필수"
+        }
+      ],
+      "tip": "TER은 지정석제가 아니므로 미리 사지 말고 당일 날씨와 어르신 컨디션을 보고 SNCF 앱이나 역 자동발권기에서 바로 결제하는 것이 가장 안전합니다.",
+      "url": "https://www.sncf-connect.com/en-en/ter"
+    }
+  ],
+  "vanVerdict": {
+    "winner": "마르세유 생샤를역 픽업 → 몽펠리에 생로크역 반납 · Alamo 9인승 자동(Renault Trafic)",
+    "baseTotal": "€352.82 (편도비 포함)",
+    "fullCoverTotal": "€478.02 (완전자차 Full Coverage 포함)",
+    "reason": "아비뇽 TGV 픽업(기본 €349.85 / 완전자차 €502.85)과 기본가는 €3 차이지만 완전자차는 마르세유가 €25 더 저렴하고, 5인 기차값(약 €60~€110)도 절약됩니다. 또한 1/25 이동일에 엑상프로방스(Aix) 점심·산책 경유 후 아비뇽 숙소로 직행할 수 있습니다."
+  },
+  "vans": [
+    {
+      "route": "마르세유 생샤를 → 몽펠리에 생로크 (추천)",
+      "supplier": "Alamo (8.2) ★1순위",
+      "vehicle": "Renault Trafic 9인승 (자동 Auto)",
+      "baseEur": "€352.82",
+      "fullCoverEur": "€478.02 (+€25.04/일)",
+      "oneWay": "포함 (현지 €0.01)",
+      "coverage": "무제한 주행 · CDW+도난 포함(면책 €4,000) · 보증금 €500 · 48h 전 무료취소",
+      "recommended": true
+    },
+    {
+      "route": "마르세유 생샤를 → 몽펠리에 생로크",
+      "supplier": "Enterprise (7.7)",
+      "vehicle": "Renault Trafic 9인승 (자동 Auto)",
+      "baseEur": "€351.13",
+      "fullCoverEur": "€476.33 (+€25.04/일)",
+      "oneWay": "포함 (현지 €0.01)",
+      "coverage": "무제한 주행 · CDW+도난 포함(면책 €4,000) · 보증금 €500 · 48h 전 무료취소",
+      "recommended": false
+    },
+    {
+      "route": "마르세유 생샤를 → 몽펠리에 생로크 (수동 참고)",
+      "supplier": "Alamo (8.2)",
+      "vehicle": "Renault Trafic 9인승 (수동 Manual)",
+      "baseEur": "€297.90",
+      "fullCoverEur": "€415.30 (+€23.48/일)",
+      "oneWay": "포함 (현지 €0.01)",
+      "coverage": "자동과 €55 차이 — 프로방스 원형교차로·언덕길 감안 시 자동 권장",
+      "recommended": false
+    },
+    {
+      "route": "아비뇽 TGV → 몽펠리에 생로크 (비교)",
+      "supplier": "Alamo (8.1)",
+      "vehicle": "Renault Trafic 9인승 (자동 Auto)",
+      "baseEur": "€349.85",
+      "fullCoverEur": "€502.85 (+€30.60/일)",
+      "oneWay": "포함 (현지 €0.01)",
+      "coverage": "무제한 주행 · CDW+도난 포함 · 마르세유 대비 완전자차 +€25 & 5인 기차비 추가",
+      "recommended": false
+    },
+    {
+      "route": "아비뇽 TGV → 몽펠리에 생로크 (주의)",
+      "supplier": "Enterprise (8.5)",
+      "vehicle": "Renault Trafic 9인승 (자동 Auto)",
+      "baseEur": "€346.32",
+      "fullCoverEur": "€499.32 (+€30.60/일)",
+      "oneWay": "포함 (현지 €0.01)",
+      "coverage": "주의: 기본 요금에 도난보험(Theft Protection) 미포함! 무료 추가운전자 포함",
+      "recommended": false
+    }
+  ],
+  "vanChecklist": [
+    "한국 필수 서류 4종: 여권 원본 + 한국 실물 운전면허증(2종 보통 이상, 9인승 B등급) + 1949 제네바 협약 정식 국제운전면허증(IDP, 영문면허증 단독 불가) + 주 운전자 본인 명의 해외결제 실물 신용카드(보증금 €500 승인용, 체크카드 불가)",
+    "몽펠리에 생로크역 반납 시간: 데스크가 18:00에 마감되므로 1/29 카르카손 당일치기 후 17:00 반납 일정으로 예약·복귀 권장",
+    "프랑스 ZFE 저공해 구역(Crit'Air): 마르세유·몽펠리에 모두 Crit'Air 스티커 의무 구역이나 대형 렌터카(Alamo/Enterprise) 최신 차량은 기본 부착되어 있음(인수 시 앞유리 우측 하단 스티커 유무 확인)",
+    "차량 제원 주의: 9인승 Renault Trafic 기준 전고 약 1.97~2.00m · 전장 약 5.08~5.48m → 지하주차장 진입 금지, 야외 평지 주차장만 이용 (아비뇽 단층 빌라·Mas La Caly는 야외 주차 완비)"
+  ],
+  "stayDeepCheck": [
+    {
+      "city": "아비뇽 1위",
+      "name": "Villa with heated pool near Avignon (€465)",
+      "details": "완전 단층(계단 0) · 4BR(140×190 더블 3개 + 성인용 90×190 2층침대 2개, 소파베드 0!) · 워크인 샤워 욕실 2개 + 분리 화장실 3개 · 전용 주차 3대 · 11월~2월 벽난로 가동(1월 이용 가능!) · A7/A9 고속도로 15분"
+    },
+    {
+      "city": "아비뇽 2위",
+      "name": "La Casa Di Marco (€683)",
+      "details": "100㎡ 독채 · 3BR(160×200 퀸 2개 + 90×190 싱글 2개, 소파베드 0!) · 욕실 2개 · 체크인 17:00~ / 체크아웃 ~11:00 · 아비뇽 5분 · 퐁뒤가르 30분 · 레보/생레미 35분 · 고르드 50분"
+    },
+    {
+      "city": "아비뇽 3위",
+      "name": "Mas La Caly (€1,112)",
+      "details": "190㎡ 석조 마스(2021 리모델링) · 5BR(180×200 킹 3개 싱글 분리 가능! + 160×200 퀸 1 + 140×190 & 싱글 2) · 전용 욕실 4개 포함 총 5.5BA · 라클렛 기계·대형 정원·야외 주차"
+    },
+    {
+      "city": "리옹 2위 (주의!)",
+      "name": "LUGDUN'HOME - Terreaux (€554)",
+      "details": "실측 상세 확인 결과 2BR 중 1개는 천고 1.5m 복층 메자닌(140cm 더블) + 거실 17cm 매트리스 소파베드 1개 구성 · 세탁기/건조기 공용실 이용 · Sirha 초저가(€554) 대신 수면 타협 필요"
+    },
+    {
+      "city": "바르셀로나 공동 3위",
+      "name": "Aspasios Sagrada Familia (€443)",
+      "details": "24/7 긴급 지원 + 온라인 비대면 셀프체크인 + 엘리베이터 + 난방 + 사그라다 파밀리아 뷰 공용 루프탑 · 스페인 관광세 별도 · 할인 특가 환불불가 여부 및 1/12 전 무료취소 옵션 확인 필요"
+    },
+    {
+      "city": "바르셀로나 공동 6위",
+      "name": "Apartments Corsega by Stay Unique (€455)",
+      "details": "체크인 15:00~ · 스마트락 · 엘리베이터 · 주의: €29 환불불가 파손보험 옵션 또는 보증금 정책 존재, 예약 시 24시간/무료취소 조건 확인 필요"
+    }
+  ],
+  "discoverCarsUrl": "https://www.discovercars.com/"
+}

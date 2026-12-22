@@ -486,13 +486,136 @@ function setupExplorer() {
   renderTable();
 }
 
+function renderTransport(data) {
+  const root = document.getElementById('transport-root');
+  if (!root || !data) return;
+
+  const summaryHtml = `
+    <div class="hero-meta-grid" style="margin-bottom: 1.5rem;">
+      ${data.summaryCards
+        .map(
+          (c) => `
+        <div class="meta-tile">
+          <span class="meta-label">${esc(c.label)}</span>
+          <span class="meta-value">${esc(c.value)}</span>
+          <small style="display:block; margin-top:0.25rem; color:var(--text-muted); font-size:0.78rem;">${esc(c.note)}</small>
+        </div>`
+        )
+        .join('')}
+    </div>`;
+
+  const trainsHtml = `
+    <h3 class="sub-heading">1. 기차 5인 총액 · 요금 종류별 비교</h3>
+    <div class="transport-grid">
+      ${data.trains
+        .map(
+          (t) => `
+        <article class="transport-card">
+          <div class="stay-header">
+            <span class="badge badge-${esc(t.badgeType || 'neutral')}">${esc(t.priority)}</span>
+          </div>
+          <h4 class="stay-name">${esc(t.route)}</h4>
+          <p class="stay-loc">${esc(t.train)} · ${esc(t.times)}</p>
+          <p class="stay-specs" style="font-size:0.83rem; color:var(--text-muted);">${esc(t.status)}</p>
+          <div class="fare-list">
+            ${t.fares
+              .map(
+                (f) => `
+              <div class="fare-row">
+                <div>
+                  <strong>${esc(f.name)}</strong>
+                  <div class="fare-rules">${esc(f.rules)}</div>
+                </div>
+                <div class="fare-price">
+                  <strong>${esc(f.totalEur)}</strong>
+                  <small>${esc(f.perPax)}</small>
+                </div>
+              </div>`
+              )
+              .join('')}
+          </div>
+          <p class="stay-note" style="margin-top:0.7rem; margin-bottom:0.75rem;">💡 ${esc(t.tip)}</p>
+          <a class="btn btn-primary" href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">공식 예매 페이지 열기 ↗</a>
+        </article>`
+        )
+        .join('')}
+    </div>`;
+
+  const v = data.vanVerdict;
+  const vansHtml = `
+    <h3 class="sub-heading" style="margin-top:2rem;">2. 9인승 자동 밴 5일 편도 렌터카 (1/25 10:00 → 1/29 17:00~18:00)</h3>
+    <div class="city-alert" data-type="info" style="margin-bottom:1rem;">
+      <strong>추천 1순위:</strong> ${esc(v.winner)} — 기본 <strong>${esc(v.baseTotal)}</strong> / 완전자차 포함 <strong>${esc(v.fullCoverTotal)}</strong><br />
+      <span style="color:var(--text-muted);">${esc(v.reason)}</span>
+    </div>
+    <div class="table-wrapper" tabindex="0" role="region" aria-label="9인승 밴 렌터카 비교표">
+      <table class="stays-table">
+        <thead>
+          <tr>
+            <th scope="col">구간</th>
+            <th scope="col">렌터카사</th>
+            <th scope="col">차종 · 변속기</th>
+            <th scope="col">기본 총액</th>
+            <th scope="col">완전자차 포함</th>
+            <th scope="col">편도 수수료</th>
+            <th scope="col">보험 · 보증금 · 조건</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${data.vans
+            .map(
+              (row) => `
+            <tr${row.recommended ? ' style="background: color-mix(in srgb, var(--olive-bg) 45%, var(--surface));"' : ''}>
+              <th scope="row">${esc(row.route)}</th>
+              <td><strong>${esc(row.supplier)}</strong></td>
+              <td>${esc(row.vehicle)}</td>
+              <td><strong>${esc(row.baseEur)}</strong></td>
+              <td><strong>${esc(row.fullCoverEur)}</strong></td>
+              <td><span class="badge badge-olive">${esc(row.oneWay)}</span></td>
+              <td class="cell-notes">${esc(row.coverage)}</td>
+            </tr>`
+            )
+            .join('')}
+        </tbody>
+      </table>
+    </div>
+    <div style="margin-top:0.9rem; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.75rem;">
+      <a class="btn btn-primary" href="${esc(data.discoverCarsUrl)}" target="_blank" rel="noopener noreferrer">DiscoverCars 실시간 조회 열기 ↗</a>
+      <small style="color:var(--text-muted);">※ 2026-12-22 DiscoverCars 실시간 조회 기준 (운전자 35세, EUR)</small>
+    </div>
+    <ul class="veto-list" style="margin-top:1rem;">
+      ${data.vanChecklist.map((item) => `<li>${esc(item)}</li>`).join('')}
+    </ul>`;
+
+  const deepHtml = `
+    <h3 class="sub-heading" style="margin-top:2rem;">3. 주요 Airbnb 상위 숙소 침대 · 1월 난방 · 규정 정밀 실측</h3>
+    <div class="decisions-grid">
+      ${data.stayDeepCheck
+        .map(
+          (s) => `
+        <article class="decision-card">
+          <div class="decision-top">
+            <span class="badge badge-cobalt">${esc(s.city)}</span>
+          </div>
+          <h4 class="decision-verdict" style="font-size:0.98rem;">${esc(s.name)}</h4>
+          <p class="decision-detail">${esc(s.details)}</p>
+        </article>`
+        )
+        .join('')}
+    </div>`;
+
+  root.innerHTML = summaryHtml + trainsHtml + vansHtml + deepHtml;
+}
+
 async function init() {
-  const [debateRes, staysRes] = await Promise.all([
+  const [debateRes, staysRes, transportRes] = await Promise.all([
     fetch('./data/debate.json'),
     fetch('./data/all_stays.json'),
+    fetch('./data/transport.json'),
   ]);
   debateData = await debateRes.json();
   allStays = await staysRes.json();
+  const transportData = transportRes.ok ? await transportRes.json() : null;
 
   for (const city of debateData.cities) {
     for (const f of city.finalists) {
@@ -512,6 +635,7 @@ async function init() {
   renderCityTabsAndPanels();
   syncPortfolioUI();
   renderChecklist();
+  renderTransport(transportData);
   setupExplorer();
 
   for (const presetKey of ['balanced', 'value', 'safe']) {
