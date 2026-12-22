@@ -236,8 +236,8 @@
     "beds": "더블1+싱글1+소파베드1",
     "sofa": "필수",
     "rating": "4.66/5 (115)",
-    "price": "미조회 (에어비앤비 미조회)",
-    "notes": "프레스킬 평지, 무료 차고 도보 5분 · 기존 후보"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 프레스킬 평지, 무료 차고 도보 5분 · 기존 후보"
   },
   {
     "city": "lyon",
@@ -380,8 +380,8 @@
     "beds": "퀸(160×200) 2개 + 소파베드(140×190) 1개",
     "sofa": "필수",
     "rating": "5.0/5 (212, 상위 1%)",
-    "price": "미조회 (에어비앤비 미조회)",
-    "notes": "5층(엘리베이터 있음), 세탁기·건조기·에어컨 완비, 광장 앞 저녁 소음 가능"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 5층(엘리베이터 있음), 세탁기·건조기·에어컨 완비, 광장 앞 저녁 소음 가능"
   },
   {
     "city": "marseille",
@@ -556,8 +556,8 @@
     "beds": "침실1(미표기) + 퀸1 + 더블1 + 소파",
     "sofa": "불필요",
     "rating": "미노출",
-    "price": "미노출 (에어비앤비 별도 조회)",
-    "notes": "건물 아래 유료 주차장 2곳 · 에어컨/난방 · 세탁기·식기세척기"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 건물 아래 유료 주차장 2곳 · 에어컨/난방 · 세탁기·식기세척기"
   },
   {
     "city": "marseille",
@@ -572,8 +572,8 @@
     "beds": "침실3 (12·12·14㎡, 세부 크기 미노출)",
     "sofa": "불필요",
     "rating": "미노출",
-    "price": "미노출 (에어비앤비 별도 조회)",
-    "notes": "인근 노상주차 + Q-Park Breteuil 도보 5분 · 거실 다소 협소 후기"
+    "price": "실시간 €560 (총액, MCP 검증)",
+    "notes": "인근 노상주차 + Q-Park Breteuil 도보 5분 · 거실 다소 협소 후기 · [Airbnb MCP 2027-01 예약가능 실측: €560 for 3 nights]"
   },
   {
     "city": "marseille",
@@ -716,8 +716,8 @@
     "beds": "침실5·침대5 (각 방 전용 욕실)",
     "sofa": "불필요",
     "rating": "미노출",
-    "price": "미노출 (에어비앤비 별도 조회)",
-    "notes": "옆 건물 무료 주차 1대 제공 · 16:00~ / ~11:00 · 주차확인"
+    "price": "실시간 €871 (총액, MCP 검증)",
+    "notes": "옆 건물 무료 주차 1대 제공 · 16:00~ / ~11:00 · 주차확인 · [Airbnb MCP 2027-01 예약가능 실측: €871 for 3 nights]"
   },
   {
     "city": "avignon",
@@ -732,8 +732,8 @@
     "beds": "퀸3 + 더블1 + 거실 소파",
     "sofa": "불필요",
     "rating": "4.86/5 (7)",
-    "price": "미노출 (에어비앤비 별도 조회)",
-    "notes": "인근 유료 주차장 이용(전용 없음) · 세탁기·식기세척기"
+    "price": "실시간 €832 (총액, MCP 검증)",
+    "notes": "인근 유료 주차장 이용(전용 없음) · 세탁기·식기세척기 · [Airbnb MCP 2027-01 예약가능 실측: €832 for 3 nights, originally €990]"
   },
   {
     "city": "avignon",
@@ -748,8 +748,8 @@
     "beds": "침대 2개 표기 (5인 구성 사전 확인 필수)",
     "sofa": "확인 필요",
     "rating": "4.99/5 (상위 5%)",
-    "price": "미노출 (에어비앤비 별도 조회)",
-    "notes": "주차 포함(차종 제한 확인 필요) · 에어컨 · 주차확인"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 주차 포함(차종 제한 확인 필요) · 에어컨 · 주차확인"
   },
   {
     "city": "avignon",
@@ -828,8 +828,8 @@
     "beds": "킹1+퀸1+싱글2+추가(총 5침대)",
     "sofa": "불필요",
     "rating": "4.97/5 (39)",
-    "price": "미노출 (에어비앤비 별도 조회)",
-    "notes": "부지 내 4대 무료 주차(9인승 밴 여유!) · 벽난로·연중 온수풀 · 이색 1박"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 부지 내 4대 무료 주차(9인승 밴 여유!) · 벽난로·연중 온수풀 · 이색 1박"
   },
   {
     "city": "avignon",
@@ -844,8 +844,8 @@
     "beds": "침대 3개 (배정 확인 필수)",
     "sofa": "확인 필요",
     "rating": "4.92/5 (13)",
-    "price": "미노출 (에어비앤비 별도 조회)",
-    "notes": "개별 냉난방 · 레보 성채 조망 (인근 Baumanière는 1월 월~목 휴무 주의) · 이색 1박"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 개별 냉난방 · 레보 성채 조망 (인근 Baumanière는 1월 월~목 휴무 주의) · 이색 1박"
   },
   {
     "city": "montpellier",
@@ -892,8 +892,8 @@
     "beds": "퀸2 + 싱글2",
     "sofa": "불필요",
     "rating": "4.61/5 (18)",
-    "price": "미노출 (에어비앤비 별도 조회)",
-    "notes": "리노베이션·중앙 에어컨·세탁기/건조기"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 리노베이션·중앙 에어컨·세탁기/건조기"
   },
   {
     "city": "montpellier",
@@ -1100,8 +1100,8 @@
     "beds": "3BR/3BA, 킹 3개(소파베드 0)",
     "sofa": "불필요",
     "rating": "4.78 (83)",
-    "price": "에어비앤비 링크 확인",
-    "notes": "23:30 이후 도착 시 추가 수수료/키박스 확인 필요"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 23:30 이후 도착 시 추가 수수료/키박스 확인 필요"
   },
   {
     "city": "barcelona",
@@ -1116,8 +1116,8 @@
     "beds": "3BR/1BA, 더블1+싱글3(최대 5인)",
     "sofa": "불필요",
     "rating": "4.66 (287)",
-    "price": "에어비앤비 링크 확인",
-    "notes": "유연한 도착 조율 언급(슈퍼호스트 Nestor)"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 유연한 도착 조율 언급(슈퍼호스트 Nestor)"
   },
   {
     "city": "barcelona",
@@ -1132,8 +1132,8 @@
     "beds": "2BR/2.5BA, 더블2+싱글1+소파1",
     "sofa": "필수",
     "rating": "4.91",
-    "price": "에어비앤비 링크 확인",
-    "notes": "셀프 체크인 15:00~24:00 (심야 유리)"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 셀프 체크인 15:00~24:00 (심야 유리)"
   },
   {
     "city": "barcelona",
@@ -1148,8 +1148,8 @@
     "beds": "3BR/1BA, 침대 5개(최대 5인)",
     "sofa": "불필요",
     "rating": "5.0 (소수)",
-    "price": "에어비앤비 링크 확인",
-    "notes": "스마트락 셀프 체크인"
+    "price": "실시간 €900 (총액, MCP 검증)",
+    "notes": "스마트락 셀프 체크인 · [Airbnb MCP 2027-01 예약가능 실측: €900 for 2 nights]"
   },
   {
     "city": "barcelona",
@@ -1164,8 +1164,8 @@
     "beds": "3BR (세부 미확인)",
     "sofa": "불필요",
     "rating": "미확인",
-    "price": "에어비앤비 링크 확인",
-    "notes": "셀프 체크인 가능"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 셀프 체크인 가능"
   },
   {
     "city": "barcelona",
@@ -1180,8 +1180,8 @@
     "beds": "2BR, 침대 4개(최대 5인)",
     "sofa": "확인 필요",
     "rating": "미확인",
-    "price": "에어비앤비 링크 확인",
-    "notes": "15:00 이후 입실, 24h 다국어 지원"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 15:00 이후 입실, 24h 다국어 지원"
   },
   {
     "city": "lyon",
@@ -1196,8 +1196,8 @@
     "beds": "2BR, 킹2+소파베드1",
     "sofa": "필수",
     "rating": "4.9 (230)",
-    "price": "에어비앤비 링크 확인",
-    "notes": "슈퍼호스트 Eric, 엘리베이터 확인 필요"
+    "price": "실시간 €924 (총액, MCP 검증)",
+    "notes": "슈퍼호스트 Eric, 엘리베이터 확인 필요 · [Airbnb MCP 2027-01 예약가능 실측: €924 for 3 nights]"
   },
   {
     "city": "lyon",
@@ -1212,8 +1212,8 @@
     "beds": "2BR+소파(최대 6인)",
     "sofa": "필수",
     "rating": "미확인",
-    "price": "에어비앤비 링크 확인",
-    "notes": "높은 천장·원목 바닥 역사적 구조"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 높은 천장·원목 바닥 역사적 구조"
   },
   {
     "city": "lyon",
@@ -1228,8 +1228,8 @@
     "beds": "2BR/1.5BA, 침대 5개",
     "sofa": "확인 필요",
     "rating": "미확인",
-    "price": "에어비앤비 링크 확인",
-    "notes": "엘리베이터 확인 필요"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 엘리베이터 확인 필요"
   },
   {
     "city": "lyon",
@@ -1244,8 +1244,8 @@
     "beds": "3BR, 더블1+싱글3+보조(최대 9인)",
     "sofa": "불필요",
     "rating": "4.91 (22)",
-    "price": "에어비앤비 링크 확인",
-    "notes": "19시 이후 키박스 셀프 체크인"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 19시 이후 키박스 셀프 체크인"
   },
   {
     "city": "lyon",
@@ -1260,8 +1260,8 @@
     "beds": "3BR, 더블2+싱글1·보조",
     "sofa": "불필요",
     "rating": "5.0 (1)",
-    "price": "에어비앤비 링크 확인",
-    "notes": "엘리베이터 확인 필요"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 엘리베이터 확인 필요"
   },
   {
     "city": "lyon",
@@ -1276,8 +1276,8 @@
     "beds": "3BR, 퀸1+더블2",
     "sofa": "불필요",
     "rating": "4.88 (25)",
-    "price": "에어비앤비 링크 확인",
-    "notes": "계단 주의(대형 캐리어)"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 계단 주의(대형 캐리어)"
   },
   {
     "city": "marseille",
@@ -1292,8 +1292,8 @@
     "beds": "3BR/1.5BA, 퀸3(메자닌 포함)",
     "sofa": "불필요",
     "rating": "4.71 (311)",
-    "price": "에어비앤비 링크 확인",
-    "notes": "복층·테라스 전망"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 복층·테라스 전망"
   },
   {
     "city": "marseille",
@@ -1308,8 +1308,8 @@
     "beds": "세부 침대 페이지 확인 필요",
     "sofa": "확인 필요",
     "rating": "미확인",
-    "price": "에어비앤비 링크 확인",
-    "notes": "바다 전망 테라스"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 바다 전망 테라스"
   },
   {
     "city": "marseille",
@@ -1324,8 +1324,8 @@
     "beds": "3BR, 더블2+2층침대1",
     "sofa": "불필요",
     "rating": "5.0 (6)",
-    "price": "에어비앤비 링크 확인",
-    "notes": "침실 2개가 바(bar) 위 도로변(소음 확인)"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 침실 2개가 바(bar) 위 도로변(소음 확인)"
   },
   {
     "city": "marseille",
@@ -1340,8 +1340,8 @@
     "beds": "3BR/2BA, 더블3",
     "sofa": "불필요",
     "rating": "미확인",
-    "price": "에어비앤비 링크 확인",
-    "notes": "계단 주의"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 계단 주의"
   },
   {
     "city": "avignon",
@@ -1356,8 +1356,8 @@
     "beds": "5BR",
     "sofa": "불필요",
     "rating": "4.93 (14)",
-    "price": "에어비앤비 링크 확인",
-    "notes": "도보 관광 편리"
+    "price": "실시간 €1,204 (총액, MCP 검증)",
+    "notes": "도보 관광 편리 · [Airbnb MCP 2027-01 예약가능 실측: €1,204 for 3 nights, originally €1,287]"
   },
   {
     "city": "avignon",
@@ -1372,8 +1372,8 @@
     "beds": "3BR/2BA, 침대 4개(최대 6인)",
     "sofa": "불필요",
     "rating": "미확인",
-    "price": "에어비앤비 링크 확인",
-    "notes": "에어컨·EV 충전기"
+    "price": "실시간 €470 (총액, MCP 검증)",
+    "notes": "에어컨·EV 충전기 · [Airbnb MCP 2027-01 예약가능 실측: €470 for 3 nights]"
   },
   {
     "city": "avignon",
@@ -1388,8 +1388,8 @@
     "beds": "5BR/4BA",
     "sofa": "불필요",
     "rating": "슈퍼호스트",
-    "price": "에어비앤비 링크 확인",
-    "notes": "9인승 밴 주차 최적!"
+    "price": "실시간 €1,385 (총액, MCP 검증)",
+    "notes": "9인승 밴 주차 최적! · [Airbnb MCP 2027-01 예약가능 실측: €1,385 for 3 nights]"
   },
   {
     "city": "avignon",
@@ -1404,8 +1404,8 @@
     "beds": "2BR, 침대 3개",
     "sofa": "확인 필요",
     "rating": "5.0 (8)",
-    "price": "에어비앤비 링크 확인",
-    "notes": "주의: 비성수기 최소 3박 (1박 불가)"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 주의: 비성수기 최소 3박 (1박 불가)"
   },
   {
     "city": "avignon",
@@ -1420,8 +1420,8 @@
     "beds": "3침대/1BA(최대 5인)",
     "sofa": "확인 필요",
     "rating": "4.86 (118)",
-    "price": "에어비앤비 링크 확인",
-    "notes": "와이너리 포도밭·벽난로"
+    "price": "실시간 €440 (총액, MCP 검증)",
+    "notes": "와이너리 포도밭·벽난로 · [Airbnb MCP 2027-01 예약가능 실측: €440 for 3 nights]"
   },
   {
     "city": "avignon",
@@ -1436,8 +1436,8 @@
     "beds": "세부 페이지 확인 필요",
     "sofa": "확인 필요",
     "rating": "미확인",
-    "price": "에어비앤비 링크 확인",
-    "notes": "장작 벽난로"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 장작 벽난로"
   },
   {
     "city": "avignon",
@@ -1452,8 +1452,8 @@
     "beds": "세부 페이지 확인 필요",
     "sofa": "확인 필요",
     "rating": "슈퍼호스트 6년",
-    "price": "에어비앤비 링크 확인",
-    "notes": "올리브밭 뷰"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 올리브밭 뷰"
   },
   {
     "city": "avignon",
@@ -1468,8 +1468,8 @@
     "beds": "다수 침실(650㎡ 대저택)",
     "sofa": "확인 필요",
     "rating": "미확인",
-    "price": "에어비앤비 링크 확인",
-    "notes": "초고급 스플러지, 밴 진입 확인 필요"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 초고급 스플러지, 밴 진입 확인 필요"
   },
   {
     "city": "montpellier",
@@ -1484,8 +1484,8 @@
     "beds": "2BR, 더블2+소파2(최대 5인)",
     "sofa": "필수",
     "rating": "미확인",
-    "price": "에어비앤비 링크 확인",
-    "notes": "소파베드 사용 가능성"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 소파베드 사용 가능성"
   },
   {
     "city": "montpellier",
@@ -1500,8 +1500,8 @@
     "beds": "2BR 복층(70㎡), 침대 4개(소파 포함)",
     "sofa": "필수",
     "rating": "5.0 (5)",
-    "price": "에어비앤비 링크 확인",
-    "notes": "역→성채 약 2km(택시 €7~10 권장)"
+    "price": "실시간 €413 (총액, MCP 검증)",
+    "notes": "역→성채 약 2km(택시 €7~10 권장) · [Airbnb MCP 2027-01 예약가능 실측: €413 for 2 nights]"
   },
   {
     "city": "montpellier",
@@ -1516,8 +1516,8 @@
     "beds": "3BR, 침대 3개",
     "sofa": "불필요",
     "rating": "미확인",
-    "price": "에어비앤비 링크 확인",
-    "notes": "성벽 전망 테라스"
+    "price": "실시간 €229 (총액, MCP 검증)",
+    "notes": "성벽 전망 테라스 · [Airbnb MCP 2027-01 예약가능 실측: €229 for 2 nights, originally €312]"
   },
   {
     "city": "barcelona",
@@ -1676,8 +1676,8 @@
     "beds": "침실3 (세부 페이지 확인)",
     "sofa": "불필요",
     "rating": "상세 확인",
-    "price": "실시간 링크 확인",
-    "notes": "건물 24시간 상주 직원 + 셀프 체크인 + 엘리베이터 + 짐 보관 가능 (심야 도착 최적 에어비앤비!)"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 건물 24시간 상주 직원 + 셀프 체크인 + 엘리베이터 + 짐 보관 가능 (심야 도착 최적 에어비앤비!)"
   },
   {
     "city": "barcelona",
@@ -1692,8 +1692,8 @@
     "beds": "침실3(침대4) + 거실 소파베드1",
     "sofa": "불필요",
     "rating": "4.66/5",
-    "price": "실시간 링크 확인",
-    "notes": "엘리베이터 있음, 욕실 2개(욕조1+샤워1), 햇살 테라스, 도시세 €9.50/인/박 별도"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 엘리베이터 있음, 욕실 2개(욕조1+샤워1), 햇살 테라스, 도시세 €9.50/인/박 별도"
   },
   {
     "city": "barcelona",
@@ -1708,8 +1708,8 @@
     "beds": "침실3, 침대 4개",
     "sofa": "불필요",
     "rating": "4.77/5",
-    "price": "실시간 링크 확인",
-    "notes": "산츠역 도보권, 에어컨, 심야 체크인 여부 호스트 확인 필요"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 산츠역 도보권, 에어컨, 심야 체크인 여부 호스트 확인 필요"
   },
   {
     "city": "barcelona",
@@ -1724,8 +1724,8 @@
     "beds": "침실3 (상세 확인)",
     "sofa": "불필요",
     "rating": "상세 확인",
-    "price": "실시간 링크 확인",
-    "notes": "산츠 중심 도보 접근성 우수, 심야 체크인 사전 확인"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 산츠 중심 도보 접근성 우수, 심야 체크인 사전 확인"
   },
   {
     "city": "barcelona",
@@ -1740,8 +1740,8 @@
     "beds": "더블2 + 싱글2 (침실 4개!)",
     "sofa": "불필요",
     "rating": "상세 확인",
-    "price": "실시간 링크 확인",
-    "notes": "엘리베이터 2대 + 컨시어지, 조용한 주거지. 단 20시 이후 €25 / 23시 이후 €40 심야 수수료"
+    "price": "실시간 €575 (총액, MCP 검증)",
+    "notes": "엘리베이터 2대 + 컨시어지, 조용한 주거지. 단 20시 이후 €25 / 23시 이후 €40 심야 수수료 · [Airbnb MCP 2027-01 예약가능 실측: €575 for 2 nights, originally €661]"
   },
   {
     "city": "lyon",
@@ -1772,8 +1772,8 @@
     "beds": "3침실 총 6침대",
     "sofa": "불필요",
     "rating": "슈퍼호스트",
-    "price": "실시간 링크 확인",
-    "notes": "욕실 3개, BnGo 전문 컨시어지 관리, 대가족 여유 공간"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 욕실 3개, BnGo 전문 컨시어지 관리, 대가족 여유 공간"
   },
   {
     "city": "lyon",
@@ -1788,8 +1788,8 @@
     "beds": "더블 침대 3개",
     "sofa": "불필요",
     "rating": "5.0/5",
-    "price": "실시간 링크 확인",
-    "notes": "실제 투숙객이 \"3개 침실 모두 더블침대라 최고\" 극찬, 엘리베이터 여부 확인 필요"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 실제 투숙객이 \"3개 침실 모두 더블침대라 최고\" 극찬, 엘리베이터 여부 확인 필요"
   },
   {
     "city": "lyon",
@@ -1804,8 +1804,8 @@
     "beds": "침실 3개 (상세 확인)",
     "sofa": "불필요",
     "rating": "상세 확인",
-    "price": "실시간 링크 확인",
-    "notes": "프레스킬 한가운데 평지, 에어컨 완비, 엘리베이터 확인 필요"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 프레스킬 한가운데 평지, 에어컨 완비, 엘리베이터 확인 필요"
   },
   {
     "city": "lyon",
@@ -2044,8 +2044,8 @@
     "beds": "퀸 3개 (각 방 전용 샤워실+TV)",
     "sofa": "불필요",
     "rating": "상세 확인",
-    "price": "실시간 링크 확인",
-    "notes": "1층·엘리베이터(입구 4계단), 15:00~20:00 셀프체크인 / ~11:00, 인근 NATIOPARK 유료주차"
+    "price": "숙소 삭제됨 (HTTP 410, MCP)",
+    "notes": "[매진/삭제] Airbnb 페이지 삭제(410) 확인 · 1층·엘리베이터(입구 4계단), 15:00~20:00 셀프체크인 / ~11:00, 인근 NATIOPARK 유료주차"
   },
   {
     "city": "marseille",
@@ -2060,8 +2060,8 @@
     "beds": "퀸(160)2 + 싱글(90)1 (딱 5인!)",
     "sofa": "불필요",
     "rating": "상세 확인",
-    "price": "실시간 링크 확인",
-    "notes": "2024년 전면 리모델링, 조용한 골목, 2층 엘리베이터 없음"
+    "price": "실시간 €502 (총액, MCP 검증)",
+    "notes": "2024년 전면 리모델링, 조용한 골목, 2층 엘리베이터 없음 · [Airbnb MCP 2027-01 예약가능 실측: €502 for 3 nights, originally €633]"
   },
   {
     "city": "marseille",
@@ -2172,8 +2172,8 @@
     "beds": "침실 3개",
     "sofa": "불필요",
     "rating": "상세 확인",
-    "price": "실시간 링크 확인",
-    "notes": "6층 엘리베이터, 생트빅투아르 산 전망 3개 발코니, 인근 주차장/차고 옵션"
+    "price": "실시간 €1,183 (총액, MCP 검증)",
+    "notes": "6층 엘리베이터, 생트빅투아르 산 전망 3개 발코니, 인근 주차장/차고 옵션 · [Airbnb MCP 2027-01 예약가능 실측: €1,183 for 3 nights]"
   },
   {
     "city": "marseille",
@@ -2188,8 +2188,8 @@
     "beds": "침실3·침대3 (6인)",
     "sofa": "불필요",
     "rating": "상세 확인",
-    "price": "실시간 링크 확인",
-    "notes": "엘리베이터·에어컨 완비"
+    "price": "실시간 €414 (총액, MCP 검증)",
+    "notes": "엘리베이터·에어컨 완비 · [Airbnb MCP 2027-01 예약가능 실측: €414 for 3 nights]"
   },
   {
     "city": "marseille",
@@ -2204,8 +2204,8 @@
     "beds": "침실3·침대3",
     "sofa": "불필요",
     "rating": "상세 확인",
-    "price": "실시간 링크 확인",
-    "notes": "160㎡ 초대형 평형 + 테라스"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 160㎡ 초대형 평형 + 테라스"
   },
   {
     "city": "avignon",
@@ -2220,8 +2220,8 @@
     "beds": "침실 3개 (상세 확인)",
     "sofa": "불필요",
     "rating": "상세 확인",
-    "price": "실시간 링크 확인",
-    "notes": "9인승 밴 최적(성 아래 야외 공원 주차), 교황청 정면 파노라마 뷰, 식기세척기·세탁기"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 9인승 밴 최적(성 아래 야외 공원 주차), 교황청 정면 파노라마 뷰, 식기세척기·세탁기"
   },
   {
     "city": "avignon",
@@ -2332,8 +2332,8 @@
     "beds": "더블 3개",
     "sofa": "불필요",
     "rating": "상세 확인",
-    "price": "실시간 링크 확인",
-    "notes": "도보 관광 최상·전용 파티오·현장 주차 1대(단 9인승 밴 크기 사전 문의 필수, 3층 계단 주의)"
+    "price": "실시간 €468 (총액, MCP 검증)",
+    "notes": "도보 관광 최상·전용 파티오·현장 주차 1대(단 9인승 밴 크기 사전 문의 필수, 3층 계단 주의) · [Airbnb MCP 2027-01 예약가능 실측: €468 for 3 nights]"
   },
   {
     "city": "avignon",
@@ -2588,8 +2588,8 @@
     "beds": "퀸1 + 더블2 (6인)",
     "sofa": "불필요",
     "rating": "상세 확인",
-    "price": "실시간 링크 확인",
-    "notes": "3침실 소파베드 불필요, 정원·에어컨, 역 거리·주차 여부 페이지 확인"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 3침실 소파베드 불필요, 정원·에어컨, 역 거리·주차 여부 페이지 확인"
   },
   {
     "city": "montpellier",
@@ -2716,8 +2716,8 @@
     "beds": "침실 3개 (6인)",
     "sofa": "불필요",
     "rating": "호스트 호평",
-    "price": "실시간 링크 확인",
-    "notes": "성벽 정면 프라이빗 테라스에서 조식·야경 감상, 전면 리모델링"
+    "price": "실시간 €420 (총액, MCP 검증)",
+    "notes": "성벽 정면 프라이빗 테라스에서 조식·야경 감상, 전면 리모델링 · [Airbnb MCP 2027-01 예약가능 실측: €420 for 2 nights, originally €635]"
   },
   {
     "city": "montpellier",
@@ -2732,8 +2732,8 @@
     "beds": "침실 3개 (6인)",
     "sofa": "불필요",
     "rating": "상세 확인",
-    "price": "실시간 링크 확인",
-    "notes": "집 앞 전용 주차 1대 + 성벽 전망 발코니 (단 3층 복층 계단 주의)"
+    "price": "실시간 €212 (총액, MCP 검증)",
+    "notes": "집 앞 전용 주차 1대 + 성벽 전망 발코니 (단 3층 복층 계단 주의) · [Airbnb MCP 2027-01 예약가능 실측: €212 for 2 nights]"
   },
   {
     "city": "montpellier",
@@ -2748,7 +2748,295 @@
     "beds": "퀸2 + 싱글2 (6인)",
     "sofa": "불필요",
     "rating": "상세 확인",
-    "price": "실시간 링크 확인",
-    "notes": "기차역·성채 둘 다 도보 5분 + 무료 전용 주차 + 키박스 셀프 체크인(16:00~ / ~10:00)"
+    "price": "예약 불가/매진 (2027-01 MCP)",
+    "notes": "[2027-01 매진/예약불가] Airbnb MCP 실측 확인 · 기차역·성채 둘 다 도보 5분 + 무료 전용 주차 + 키박스 셀프 체크인(16:00~ / ~10:00)"
+  },
+  {
+    "city": "barcelona",
+    "subtag": "MCP 실시간",
+    "source": "Airbnb MCP 실시간",
+    "type": "아파트 (Airbnb)",
+    "name": "Cozy apartments Plaza España, 3 bedrooms",
+    "platform": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/846093318788581404?check_in=2027-01-17&check_out=2027-01-19&adults=5",
+    "location": "에스파냐 광장 / 산츠역 0.55km (도보 7분)",
+    "rooms": "3BR / 1.5BA",
+    "beds": "침대 4개 (3침실)",
+    "sofa": "확인 필요",
+    "rating": "4.73/5 (3,463)",
+    "price": "실시간 €660 (2박 총액, MCP 검증)",
+    "notes": "엘리베이터(132cm+) O · 스마트락 24h 셀프체크인 O · 공항버스 A1/A2 직결 · 후기 3,463건 초고신뢰"
+  },
+  {
+    "city": "barcelona",
+    "subtag": "MCP 실시간",
+    "source": "Airbnb MCP 실시간",
+    "type": "아파트 (Airbnb)",
+    "name": "Apartments Corsega by Stay Unique",
+    "platform": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1602375221241156514?check_in=2027-01-17&check_out=2027-01-19&adults=5",
+    "location": "산츠~에이샴플라 / 산츠역 0.77km (도보 10분)",
+    "rooms": "가족형 아파트 / 1.5BA",
+    "beds": "침대 4개 (상세 구성 확인 필요)",
+    "sofa": "확인 필요",
+    "rating": "4.73/5 (202)",
+    "price": "실시간 €455 (2박 총액, MCP 검증)",
+    "notes": "ICE 주간 초가성비 · 엘리베이터(132cm+) O · Stay Unique 전문 스마트락 셀프체크인 O"
+  },
+  {
+    "city": "barcelona",
+    "subtag": "MCP 실시간",
+    "source": "Airbnb MCP 실시간",
+    "type": "부티크 아파트 (Airbnb)",
+    "name": "Aspasios Sagrada Familia Apartments, 3 bedrooms",
+    "platform": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1684094795418458585?check_in=2027-01-17&check_out=2027-01-19&adults=5",
+    "location": "에이샴플라 / 사그라다 파밀리아 인근 (산츠역 택시 12분)",
+    "rooms": "3BR / 2BA",
+    "beds": "침대 4개 (3침실)",
+    "sofa": "확인 필요",
+    "rating": "4.95/5 (171)",
+    "price": "실시간 €443 (2박 총액, 할인전 €651, MCP 검증)",
+    "notes": "엘리베이터(132cm+) O · 스마트락 셀프체크인 O · 4.95 초고평점 · 1/19 아침 산츠역 택시 2대 필요"
+  },
+  {
+    "city": "lyon",
+    "subtag": "MCP 실시간",
+    "source": "Airbnb MCP 실시간",
+    "type": "아파트 (Airbnb)",
+    "name": "LUGDUN'HOME - Terreaux \"Saône side\"",
+    "platform": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/10891999?check_in=2027-01-19&check_out=2027-01-22&adults=5",
+    "location": "프레스킬 / 테로 광장·손강변 0.52km (부숑 도보권)",
+    "rooms": "2BR / 1BA",
+    "beds": "침대 3개 (소파베드·구성 확인 필요)",
+    "sofa": "확인 필요",
+    "rating": "4.91/5 (455 · Top 5%)",
+    "price": "실시간 €554 (3박 총액, MCP 검증)",
+    "notes": "Sirha 폭등 주간 €554 파격가 · 엘리베이터(132cm+) O · 짐 보관 허용 · 대면체크인 시간 조율 필요"
+  },
+  {
+    "city": "lyon",
+    "subtag": "MCP 실시간",
+    "source": "Airbnb MCP 실시간",
+    "type": "아파트 (Airbnb)",
+    "name": "Florian's Apartments, Le Mazenod D'Antan",
+    "platform": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1775461482435476161?check_in=2027-01-19&check_out=2027-01-22&adults=5",
+    "location": "파르디외역 0.71km (도보 9분 · 폴 보퀴즈 시장 인근)",
+    "rooms": "대형 아파트 / 1BA",
+    "beds": "침대 4개",
+    "sofa": "확인 필요",
+    "rating": "4.69/5 (16)",
+    "price": "실시간 €975 (3박 총액, MCP 검증)",
+    "notes": "엘리베이터(132cm+) O · 셀프체크인 O · 무료취소 · 파르디외역 4회 이용 동선 최강(욕실 1개·리뷰 16건 유의)"
+  },
+  {
+    "city": "lyon",
+    "subtag": "MCP 실시간",
+    "source": "Airbnb MCP 실시간",
+    "type": "대형 아파트 (Airbnb)",
+    "name": "Beautiful 120 m2 apartment in Lyon",
+    "platform": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1295468769151116734?check_in=2027-01-19&check_out=2027-01-22&adults=5",
+    "location": "파르디외역 1.34km (평지 · 트램 연결)",
+    "rooms": "2BR / 1BA, 120㎡",
+    "beds": "침대 4개 (120㎡ 대형)",
+    "sofa": "확인 필요",
+    "rating": "5.00/5 (12 · Top 5%)",
+    "price": "실시간 €794 (3박 총액, MCP 검증)",
+    "notes": "엘리베이터(132cm+) O · 14년 경력 호스트 · Sirha 주간 €794 절충가(욕실 1개·표본 12건 확인)"
+  },
+  {
+    "city": "marseille",
+    "subtag": "MCP 실시간",
+    "source": "Airbnb MCP 실시간",
+    "type": "로프트 (Airbnb)",
+    "name": "Loft with character 50 m from the old port",
+    "platform": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/545709927602666342?check_in=2027-01-22&check_out=2027-01-25&adults=5",
+    "location": "구항구 70m (도보 1분 · 초근접)",
+    "rooms": "2BR / 2BA",
+    "beds": "침대 4개",
+    "sofa": "확인 필요",
+    "rating": "4.91/5 (376 · 슈퍼호스트)",
+    "price": "실시간 €510 (3박 총액, MCP 검증)",
+    "notes": "구항구 1열 감성 로프트 · 키박스 셀프체크인 O · 엘리베이터 없음(층수·계단 사전 확인 필수)"
+  },
+  {
+    "city": "marseille",
+    "subtag": "MCP 실시간",
+    "source": "Airbnb MCP 실시간",
+    "type": "대형 아파트 (Airbnb)",
+    "name": "The shadow of the Old Port, spacious apartment",
+    "platform": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/52892596?check_in=2027-01-22&check_out=2027-01-25&adults=5",
+    "location": "구항구 80m (도보 1분 · 구항구 핵심)",
+    "rooms": "3BR / 2.5BA",
+    "beds": "침대 5개 (3침실)",
+    "sofa": "불필요",
+    "rating": "4.82/5 (217 · 슈퍼호스트 11년)",
+    "price": "실시간 €768 (3박 총액, MCP 검증)",
+    "notes": "3BR/5침대/2.5BA 구항구 최강 스펙 · 엘리베이터 없음(층수 확인 필수) · 대면체크인"
+  },
+  {
+    "city": "marseille",
+    "subtag": "MCP 실시간",
+    "source": "Airbnb MCP 실시간",
+    "type": "아파트 (Airbnb)",
+    "name": "In the Heart of Marseille | Vieux-Port & Panier",
+    "platform": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1195643508736554372?check_in=2027-01-22&check_out=2027-01-25&adults=5",
+    "location": "구항구~르 파니에 0.44km",
+    "rooms": "3BR / 2BA",
+    "beds": "침대 4개 (3침실)",
+    "sofa": "확인 필요",
+    "rating": "4.75/5 (120)",
+    "price": "실시간 €507 (3박 총액, MCP 검증)",
+    "notes": "셀프체크인 O · 짐 보관 허용 · 엘리베이터 없음 + 파니에 언덕·계단 인접 유의"
+  },
+  {
+    "city": "marseille",
+    "subtag": "MCP 실시간",
+    "source": "Airbnb MCP 실시간",
+    "type": "아파트 (Airbnb)",
+    "name": "Air-conditioned apt for 6, Old Port/train station 5 min",
+    "platform": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1315206997720797965?check_in=2027-01-22&check_out=2027-01-25&adults=5",
+    "location": "구항구 0.27km (구항구~생샤를역 중간)",
+    "rooms": "2BR / 2BA",
+    "beds": "침대 3개 (소파베드 필수)",
+    "sofa": "필수",
+    "rating": "4.89/5 (148 · 슈퍼호스트)",
+    "price": "실시간 €501 (3박 총액, MCP 검증)",
+    "notes": "셀프체크인 O · 엘리베이터 없음 + 2BR/3침대(수면 위원 VETO)"
+  },
+  {
+    "city": "avignon",
+    "subtag": "MCP 실시간 · 단층 빌라",
+    "source": "Airbnb MCP 실시간",
+    "type": "독채 빌라 (Airbnb)",
+    "name": "Villa with heated pool near Avignon",
+    "platform": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1404349613230861029?check_in=2027-01-25&check_out=2027-01-28&adults=5",
+    "location": "아비뇽 3.24km (차량 7분 · 프로방스 드라이브 허브)",
+    "rooms": "4BR / 2BA (단층 독채)",
+    "beds": "침대 5개 (4침실 · 정식 침대)",
+    "sofa": "불필요",
+    "rating": "5.00/5 (34 · Top 5%)",
+    "price": "실시간 €465 (3박 총액, MCP 검증)",
+    "notes": "★전 구간 최고점 1위★ 완전 단층(계단 0!) + 무료 야외 부지 주차(9인승 밴 문앞) + EV충전기 + 셀프체크인 O + 온수풀"
+  },
+  {
+    "city": "avignon",
+    "subtag": "MCP 실시간 · 성벽+엘베",
+    "source": "Airbnb MCP 실시간",
+    "type": "아파트 (Airbnb)",
+    "name": "CeCCano – Spacious and Comfortable – Free Pkg",
+    "platform": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1083413429883048669?check_in=2027-01-25&check_out=2027-01-28&adults=5",
+    "location": "아비뇽 성벽 안 0.34km (도보 야경·미식권)",
+    "rooms": "3BR / 3BA",
+    "beds": "침대 5개 (3침실)",
+    "sofa": "불필요",
+    "rating": "4.96/5",
+    "price": "실시간 €800 (3박 총액, MCP 검증)",
+    "notes": "성벽권 희귀 대형 엘리베이터(132cm+) O + 무료 부지 주차 + 셀프체크인 O (9인승 밴 전고 2.0m/전장 5.3m 진입 사전 확답 필수)"
+  },
+  {
+    "city": "avignon",
+    "subtag": "MCP 실시간 · 이색 마스",
+    "source": "Airbnb MCP 실시간",
+    "type": "정통 프로방스 마스 (Airbnb)",
+    "name": "Mas La Caly",
+    "platform": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/50370559?check_in=2027-01-25&check_out=2027-01-28&adults=5",
+    "location": "아비뇽 외곽 7.9km (프로방스 전원 석조 마스)",
+    "rooms": "5BR / 5.5BA (1인 1실·전용욕실)",
+    "beds": "침대 7개 (5침실)",
+    "sofa": "불필요",
+    "rating": "5.00/5 (61 · Top 5%)",
+    "price": "실시간 €1,112 (3박 총액, MCP 검증)",
+    "notes": "감성 99점 인생 이색 숙소 · 무료 야외 부지 주차(9인승 밴 여유) · 기존 Trevouse(€1,385) 대비 €273 저렴 & 상위 스펙"
+  },
+  {
+    "city": "avignon",
+    "subtag": "MCP 실시간 · 빌뇌브",
+    "source": "Airbnb MCP 실시간",
+    "type": "독채 빌라 (Airbnb)",
+    "name": "La Casa Di Marco - Villa with Pool & A/C",
+    "platform": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1439895970175326512?check_in=2027-01-25&check_out=2027-01-28&adults=5",
+    "location": "빌뇌브 레자비뇽 2.98km (아비뇽 차 5~7분)",
+    "rooms": "3BR / 2.5BA",
+    "beds": "침대 5개 (3침실)",
+    "sofa": "불필요",
+    "rating": "5.00/5 (27 · Top 10%)",
+    "price": "실시간 €683 (3박 총액, MCP 검증)",
+    "notes": "무료 야외 부지 주차(9인승 밴 안전) · 아비뇽 최강 백업 빌라 · 호스트 대면체크인"
+  },
+  {
+    "city": "montpellier",
+    "subtag": "MCP 실시간",
+    "source": "Airbnb MCP 실시간",
+    "type": "아파트 (Airbnb)",
+    "name": "Sleep-in-Montpellier/Central/5ch/St Roch station",
+    "platform": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/32688849?check_in=2027-01-28&check_out=2027-01-30&adults=5",
+    "location": "생로크역 0.36km (도보 4분)",
+    "rooms": "5BR / 2BA (1인 1실)",
+    "beds": "더블 5개 (5침실)",
+    "sofa": "불필요",
+    "rating": "4.78/5 (263 · 슈퍼호스트 10년)",
+    "price": "실시간 €649 (2박 총액, MCP 검증)",
+    "notes": "키박스 셀프체크인 O · 엘리베이터 없음 + 1/28 밴 주차·1/30 짐보관 별도 해결 필요"
+  },
+  {
+    "city": "montpellier",
+    "subtag": "MCP 실시간",
+    "source": "Airbnb MCP 실시간",
+    "type": "아파트 (Airbnb)",
+    "name": "A spacious modern setting in Coeur de Ville",
+    "platform": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1011455306373128933?check_in=2027-01-28&check_out=2027-01-30&adults=5",
+    "location": "구시가지 중심 / 생로크역 0.57km (도보 7분)",
+    "rooms": "4BR / 2BA",
+    "beds": "침대 4개 (4침실)",
+    "sofa": "불필요",
+    "rating": "4.91/5 (140)",
+    "price": "실시간 €545 (2박 총액, MCP 검증)",
+    "notes": "모던 인테리어·구시가지 미식권 · 셀프체크인 O · 엘리베이터 없음 + 주차·짐보관 별도"
+  },
+  {
+    "city": "montpellier",
+    "subtag": "MCP 실시간",
+    "source": "Airbnb MCP 실시간",
+    "type": "복층 테라스 (Airbnb)",
+    "name": "Duplex T4 Hyper centre Terrace",
+    "platform": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1018043144499831098?check_in=2027-01-28&check_out=2027-01-30&adults=5",
+    "location": "생로크역·코메디 광장 0.19km (도보 2분)",
+    "rooms": "3BR / 1BA (복층+테라스)",
+    "beds": "침대 5개",
+    "sofa": "불필요",
+    "rating": "4.86/5 (251 · 슈퍼호스트)",
+    "price": "실시간 €368 (2박 총액, MCP 검증)",
+    "notes": "초중심 테라스 초저가 · 유료주차 · 엘리베이터 없음 + 복층 계단 + 욕실 1개(수면 위원 VETO)"
+  },
+  {
+    "city": "montpellier",
+    "subtag": "MCP 실시간",
+    "source": "Airbnb MCP 실시간",
+    "type": "아파트 (Airbnb)",
+    "name": "Le Belvédère – Luxury, 3 Bedrooms, A/C, Parking",
+    "platform": "Airbnb",
+    "url": "https://www.airbnb.com/rooms/1642167384353263530?check_in=2027-01-28&check_out=2027-01-30&adults=5",
+    "location": "생로크역 1.46km (무료 부지 주차)",
+    "rooms": "3BR / 1BA",
+    "beds": "더블 3개",
+    "sofa": "불필요",
+    "rating": "5.00/5 (48)",
+    "price": "실시간 €364 (2박 총액, MCP 검증)",
+    "notes": "무료 부지 주차 + 셀프체크인 O + 5.00 초가성비 · 엘리베이터 없음 + 욕실 1개 + 역 택시 이동"
   }
 ]

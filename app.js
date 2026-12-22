@@ -6,8 +6,8 @@ const CITY_LABELS = {
   montpellier: '몽펠리에 (1/28~30)',
 };
 
-const STORAGE_PICKS_KEY = 'fs2027_portfolio_picks_v1';
-const STORAGE_CHECKS_KEY = 'fs2027_checklist_v1';
+const STORAGE_PICKS_KEY = 'fs2027_portfolio_picks_v2';
+const STORAGE_CHECKS_KEY = 'fs2027_checklist_v2';
 
 const esc = (str = '') =>
   String(str)
@@ -141,11 +141,11 @@ function renderCityTabsAndPanels() {
             <div class="finalists-list">${cardsHtml}</div>
             <div class="accordion">
               <details open>
-                <summary>Round 1 → Round 2 핵심 반박 토론 하이라이트 (${city.debate.length}건)</summary>
+                <summary>Round 1 → Round 3 핵심 반박 토론 하이라이트 (${city.debate.length}건)</summary>
                 <div class="accordion-body">${debateHtml}</div>
               </details>
               <details>
-                <summary>VETO 탈락 숙소 및 제외 사유 (${city.vetoes.length}건)</summary>
+                <summary>매진·삭제 제외 및 VETO 탈락 사유 (${city.vetoes.length}건)</summary>
                 <div class="accordion-body">
                   <ul class="veto-list">${vetoHtml}</ul>
                 </div>
@@ -217,7 +217,15 @@ function renderFinalistCard(cityId, item) {
   const total = item.scores.senior + item.scores.logistics + item.scores.vibe + item.scores.budget;
   const picked = currentPicks[cityId] === item.id;
   const rankClass = item.rank <= 3 ? `rank-${item.rank}` : '';
-  const sourceBadge = item.source === '신규 발굴' ? 'badge-accent' : 'badge-cobalt';
+  const sourceBadge =
+    item.source === 'Airbnb MCP 실시간'
+      ? 'badge-olive'
+      : item.source === '신규 발굴'
+        ? 'badge-accent'
+        : 'badge-cobalt';
+  const livePriceBadge = item.livePrice
+    ? `<span class="badge badge-amber">${esc(item.livePrice)}</span>`
+    : '';
 
   return `
     <article class="stay-card ${picked ? 'is-picked' : ''}" data-card-id="${esc(item.id)}" data-card-city="${esc(cityId)}">
@@ -226,6 +234,7 @@ function renderFinalistCard(cityId, item) {
           <span class="rank-num ${rankClass}">${item.rank}위</span>
           <span class="badge ${sourceBadge}">${esc(item.source)}</span>
           <span class="badge badge-neutral">${esc(item.platform)} · ${esc(item.type)}</span>
+          ${livePriceBadge}
         </div>
         <h3 class="stay-name">${esc(item.name)}</h3>
         <p class="stay-loc">${esc(item.location)}</p>
@@ -290,8 +299,9 @@ function syncPortfolioUI() {
   });
 
   // Update preset buttons
-  for (const presetKey of ['balanced', 'safe']) {
-    const presetPicks = debateData.meta.presets[presetKey].picks;
+  for (const presetKey of ['balanced', 'value', 'safe']) {
+    const presetPicks = debateData.meta.presets[presetKey]?.picks;
+    if (!presetPicks) continue;
     const isMatch = debateData.cities.every((c) => currentPicks[c.id] === presetPicks[c.id]);
     const btn = document.getElementById(`preset-${presetKey}`);
     if (btn) btn.setAttribute('aria-pressed', String(isMatch));
@@ -334,7 +344,7 @@ function syncPortfolioUI() {
             ${city.finalists
               .map(
                 (f) =>
-                  `<option value="${esc(f.id)}" ${f.id === item.id ? 'selected' : ''}>${f.rank}위 · ${esc(f.name)} (${avgScore(f.scores).toFixed(2)}점 · ${esc(f.source)})</option>`
+                  `<option value="${esc(f.id)}" ${f.id === item.id ? 'selected' : ''}>${f.rank}위 · ${esc(f.name)} (${avgScore(f.scores).toFixed(2)}점${f.livePrice ? ` · ${esc(f.livePrice)}` : ` · ${esc(f.platform)}`})</option>`
               )
               .join('')}
           </select>
@@ -381,20 +391,28 @@ function setupExplorer() {
   const cityEl = document.getElementById('filter-city');
   const sourceEl = document.getElementById('filter-source');
   const platformEl = document.getElementById('filter-platform');
+  const hideSoldoutEl = document.getElementById('filter-hide-soldout');
   const noSofaEl = document.getElementById('filter-no-sofa');
   const finalistsOnlyEl = document.getElementById('filter-finalists-only');
   const countEl = document.getElementById('result-count');
   const tbodyEl = document.getElementById('stays-tbody');
+
+  function isSoldOut(item) {
+    const p = item.price || '';
+    return p.includes('예약 불가/매진') || p.includes('숙소 삭제됨');
+  }
 
   function renderTable() {
     const q = searchEl.value.trim().toLowerCase();
     const city = cityEl.value;
     const source = sourceEl.value;
     const platform = platformEl.value;
+    const hideSoldout = hideSoldoutEl ? hideSoldoutEl.checked : false;
     const noSofa = noSofaEl.checked;
     const finalistsOnly = finalistsOnlyEl.checked;
 
     const filtered = allStays.filter((item) => {
+      if (hideSoldout && isSoldOut(item)) return false;
       if (city !== 'all' && item.city !== city) return false;
       if (source !== 'all' && item.source !== source) return false;
       if (platform !== 'all' && !item.platform.toLowerCase().includes(platform.toLowerCase())) return false;
@@ -402,7 +420,7 @@ function setupExplorer() {
       const fin = finalistLookup.get(normUrlKey(item.url, item.name));
       if (finalistsOnly && !fin) return false;
       if (q) {
-        const hay = `${item.name} ${item.location} ${item.rooms} ${item.beds} ${item.notes} ${item.subtag} ${item.type}`.toLowerCase();
+        const hay = `${item.name} ${item.location} ${item.rooms} ${item.beds} ${item.notes} ${item.subtag} ${item.type} ${item.price}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -418,10 +436,18 @@ function setupExplorer() {
     tbodyEl.innerHTML = filtered
       .map((item) => {
         const fin = finalistLookup.get(normUrlKey(item.url, item.name));
+        const soldOut = isSoldOut(item);
         const finBadge = fin
           ? `<span class="badge badge-olive" style="margin-top:0.25rem;">결선 ${fin.rank}위 · ${avgScore(fin.scores).toFixed(1)}점</span>`
-          : '';
-        const srcBadge = item.source === '신규 발굴' ? 'badge-accent' : 'badge-cobalt';
+          : soldOut
+            ? `<span class="badge badge-danger" style="margin-top:0.25rem;">2027-01 매진/삭제</span>`
+            : '';
+        const srcBadge =
+          item.source === 'Airbnb MCP 실시간'
+            ? 'badge-olive'
+            : item.source === '신규 발굴'
+              ? 'badge-accent'
+              : 'badge-cobalt';
         const sofaBadge = item.sofa.includes('불필요')
           ? 'badge-olive'
           : item.sofa.includes('필수')
@@ -435,7 +461,7 @@ function setupExplorer() {
         const ratingPrice = [item.rating, item.price].filter((v) => v && v !== '미조회').join(' · ');
 
         return `
-          <tr>
+          <tr${soldOut ? ' style="opacity:0.62;"' : ''}>
             <th scope="row">
               <div>${esc(item.name)}</div>
               ${finBadge}
@@ -453,7 +479,7 @@ function setupExplorer() {
       .join('');
   }
 
-  for (const el of [searchEl, cityEl, sourceEl, platformEl, noSofaEl, finalistsOnlyEl]) {
+  for (const el of [searchEl, cityEl, sourceEl, platformEl, hideSoldoutEl, noSofaEl, finalistsOnlyEl].filter(Boolean)) {
     el.addEventListener('input', renderTable);
     el.addEventListener('change', renderTable);
   }
@@ -476,7 +502,8 @@ async function init() {
 
   currentPicks = loadSaved(STORAGE_PICKS_KEY, { ...debateData.meta.presets.balanced.picks });
   for (const city of debateData.cities) {
-    if (!currentPicks[city.id]) {
+    const validIds = new Set(city.finalists.map((f) => f.id));
+    if (!currentPicks[city.id] || !validIds.has(currentPicks[city.id])) {
       currentPicks[city.id] = debateData.meta.presets.balanced.picks[city.id];
     }
   }
@@ -487,17 +514,16 @@ async function init() {
   renderChecklist();
   setupExplorer();
 
-  document.getElementById('preset-balanced').addEventListener('click', () => {
-    currentPicks = { ...debateData.meta.presets.balanced.picks };
-    saveState(STORAGE_PICKS_KEY, currentPicks);
-    syncPortfolioUI();
-  });
-
-  document.getElementById('preset-safe').addEventListener('click', () => {
-    currentPicks = { ...debateData.meta.presets.safe.picks };
-    saveState(STORAGE_PICKS_KEY, currentPicks);
-    syncPortfolioUI();
-  });
+  for (const presetKey of ['balanced', 'value', 'safe']) {
+    const btn = document.getElementById(`preset-${presetKey}`);
+    if (btn && debateData.meta.presets[presetKey]) {
+      btn.addEventListener('click', () => {
+        currentPicks = { ...debateData.meta.presets[presetKey].picks };
+        saveState(STORAGE_PICKS_KEY, currentPicks);
+        syncPortfolioUI();
+      });
+    }
+  }
 }
 
 init().catch((err) => {
