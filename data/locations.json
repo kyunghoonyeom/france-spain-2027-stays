@@ -252,6 +252,18 @@
       "lng": 5.44245,
       "precision": "approx",
       "address": "Allées Provençales · 라 로통드 도보 4분 (Aix-en-Provence)"
+    },
+    "Arrivo Apartments": {
+      "lat": 41.3792,
+      "lng": 2.1449,
+      "precision": "exact",
+      "address": "Carrer de Tarragona 86, 08015 Barcelona, Spain"
+    },
+    "Spacieux T4 familial quartier gare": {
+      "lat": 43.6032,
+      "lng": 3.8819,
+      "precision": "approx",
+      "address": "Quartier Gare Saint-Roch, 34000 Montpellier, France"
     }
   },
   "landmarks": {

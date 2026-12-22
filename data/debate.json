@@ -51,31 +51,31 @@
     ],
     "presets": {
       "balanced": {
-        "label": "A안 · 종합 1위 밸런스 최적 (평균 91.20점)",
+        "label": "A안 · 100% 예약가능·전원 무료취소 최종안 (€3,654 / 인당 ₩80,280)",
         "picks": {
-          "barcelona": "bcn-cosmo",
-          "lyon": "lyon-beautiful-3br",
+          "barcelona": "bcn-ab-aspasios",
+          "lyon": "lyo-ab-florian",
           "marseille": "mrs-balcon",
           "avignon": "avn-ab-villa465",
-          "montpellier": "mpl-large-ac"
+          "montpellier": "mpl-oceania"
         }
       },
       "value": {
-        "label": "C안 · Airbnb MCP 초가성비 실측 조합 (13박 약 €2,415)",
+        "label": "C안 · 초가성비 실측 조합 (€2,698 / 인당 ₩59,270)",
         "picks": {
           "barcelona": "bcn-ab-corsega",
-          "lyon": "lyo-ab-lugdun",
-          "marseille": "mrs-balcon",
+          "lyon": "lyo-ab-120m2",
+          "marseille": "mrs-ab-loft50m",
           "avignon": "avn-ab-villa465",
-          "montpellier": "mpl-large-ac"
+          "montpellier": "mpl-ab-belvedere"
         }
       },
       "safe": {
-        "label": "B안 · 24h 프런트 + 프로방스 인생 마스 조합",
+        "label": "B안 · 산츠역 도보+프로방스 인생 마스 (€4,579 / 인당 ₩100,600)",
         "picks": {
-          "barcelona": "bcn-cosmo",
-          "lyon": "lyon-staycity",
-          "marseille": "mrs-residence",
+          "barcelona": "bcn-arrivo",
+          "lyon": "lyo-ab-florian",
+          "marseille": "mrs-balcon",
           "avignon": "avn-ab-mascaly",
           "montpellier": "mpl-oceania"
         }
@@ -138,6 +138,11 @@
       ],
       "vetoes": [
         {
+          "name": "Cosmo Apartments Sants & Occidental Barcelona 1929 (기존 1·2위)",
+          "source": "Booking.com 실측 매진 제외",
+          "reason": "2026-12-22 Booking.com 직접 조회 결과 2027-01-17~19 ICE 박람회 기간 매진(Sold Out) 확인."
+        },
+        {
           "name": "Barceló Sants (4★)",
           "source": "기존 시트",
           "reason": "감성·감사관 동시 VETO — ICE 박람회 라이브 2박 약 ₩320만 바가지 + 폐쇄적 비즈니스 호텔"
@@ -155,51 +160,15 @@
       ],
       "finalists": [
         {
-          "id": "bcn-cosmo",
-          "rank": 1,
-          "name": "Cosmo Apartments Sants",
-          "source": "기존 시트",
-          "platform": "Booking.com",
-          "type": "아파트호텔 (3BR 지정)",
-          "location": "산츠역 50m (도보 1분)",
-          "specs": "3BR 150㎡ · 더블1+싱글4+소파1 · 소파베드 불필요 · 8.4/10 (2,298건)",
-          "checkNote": "24h 리셉션. 예약 시 2BR 복층이 아닌 3BR 단층 여부·ICE 기간 실요금 확인 필수",
-          "scores": {
-            "senior": 93,
-            "logistics": 95,
-            "vibe": 76,
-            "budget": 91
-          },
-          "url": "https://www.booking.com/hotel/es/just-style.html?checkin=2027-01-17&checkout=2027-01-19&group_adults=5&no_rooms=1"
-        },
-        {
-          "id": "bcn-occidental",
-          "rank": 2,
-          "name": "Occidental Barcelona 1929 (4★)",
-          "source": "신규 발굴",
-          "platform": "Booking.com",
-          "type": "호텔 (2실 조합)",
-          "location": "에스파냐광장 2분 · 산츠역 도보 10분",
-          "specs": "패밀리 40㎡(더블1+싱글2)+더블 · 소파베드 불필요 · 9.0/10 (2,968건)",
-          "checkNote": "24h 프런트·공항버스 직결·청결 9.4. ICE 전시회 인접지라 2실 라이브 가격 확인 필수",
-          "scores": {
-            "senior": 89,
-            "logistics": 87,
-            "vibe": 91,
-            "budget": 84
-          },
-          "url": "https://www.booking.com/hotel/es/ona-hotels-terra.en-gb.html?checkin=2027-01-17&checkout=2027-01-19&group_adults=5&no_rooms=2"
-        },
-        {
           "id": "bcn-ab-aspasios",
           "name": "Aspasios Sagrada Familia Apartments, 3 bedrooms",
           "source": "Airbnb MCP 실시간",
           "platform": "Airbnb",
           "type": "부티크 3BR",
-          "livePrice": "실시간 €443 (2박)",
+          "livePrice": "€492.20 무료취소(1/12전) · €443 환불불가",
           "location": "에이샴플라 / 사그라다 파밀리아 인근 (산츠역 택시 12분)",
           "specs": "3BR / 4침대 / 2BA · 엘리베이터(132cm+) · 온라인 셀프체크인 · 24/7 긴급지원 · 사그라다뷰 루프탑 · 난방 · 평점 4.95(171)",
-          "checkNote": "24/7 긴급지원+€443 파격가! 관광세 별도·할인 특가 무료취소(1/12 전) 옵션 확인 및 1/19 아침 택시 2대 확인",
+          "checkNote": "실측 예약가능! 무료취소(1/12 전) €492.20 · 3BR/2BA · 엘베 · 24/7 긴급지원 · 4.95(171) — Arrivo 대비 €278 절감",
           "url": "https://www.airbnb.com/rooms/1684094795418458585?check_in=2027-01-17&check_out=2027-01-19&adults=5",
           "scores": {
             "senior": 89,
@@ -207,7 +176,7 @@
             "vibe": 93,
             "budget": 90
           },
-          "rank": 3
+          "rank": 1
         },
         {
           "id": "bcn-ab-plazaesp",
@@ -226,11 +195,11 @@
             "vibe": 86,
             "budget": 82
           },
-          "rank": 3
+          "rank": 1
         },
         {
           "id": "bcn-08028",
-          "rank": 5,
+          "rank": 3,
           "name": "08028 Apartments",
           "source": "신규 발굴",
           "platform": "Booking.com",
@@ -248,7 +217,7 @@
         },
         {
           "id": "bcn-inside",
-          "rank": 6,
+          "rank": 4,
           "name": "Inside Barcelona Apartments Sants",
           "source": "기존 시트",
           "platform": "Booking.com",
@@ -265,15 +234,34 @@
           "url": "https://www.booking.com/hotel/es/inside-bcn-apartments-sants.en-gb.html?checkin=2027-01-17&checkout=2027-01-19&group_adults=5&no_rooms=1"
         },
         {
+          "id": "bcn-arrivo",
+          "name": "Arrivo Apartments",
+          "source": "신규 발굴",
+          "platform": "Booking.com",
+          "type": "3BR 아파트",
+          "livePrice": "€770 무료취소(1/15전) · €705 환불불가",
+          "location": "산츠~에이샴플라 / 산츠역 450m (도보 6분 · Tarragona역 앞)",
+          "specs": "80㎡ 3BR(싱글1+싱글2+더블1, 소파베드 0) · 1BA+화장실1 · 엘리베이터 O · 폰 앱 심야체크인(01:00) · 라커룸 · 평점 8.9(1,498)",
+          "checkNote": "2채 잔여! 산츠역 도보 6분·정식 침대 4개·1/15 전 무료취소. 단 €770 고가·€150 보증금·리뷰상 벽간소음 유의",
+          "url": "https://www.booking.com/hotel/es/arrivo-stay.en-gb.html?checkin=2027-01-17&checkout=2027-01-19&group_adults=5&no_rooms=1&selected_currency=EUR",
+          "scores": {
+            "senior": 88,
+            "logistics": 93,
+            "vibe": 83,
+            "budget": 79
+          },
+          "rank": 4
+        },
+        {
           "id": "bcn-ab-corsega",
           "name": "Apartments Corsega by Stay Unique",
           "source": "Airbnb MCP 실시간",
           "platform": "Airbnb",
           "type": "가족형 아파트",
-          "livePrice": "실시간 €455 (2박)",
+          "livePrice": "€488.00 무료취소(1/16전) · €455 환불불가",
           "location": "산츠~에이샴플라 / 산츠역 0.77km (도보 10분 평지)",
           "specs": "가족형 아파트 · 4침대 / 1.5BA · 체크인 15:00~ · 엘리베이터(132cm+) · 스마트락 · 평점 4.73(202)",
-          "checkNote": "ICE €455 가성비 방어! €29 환불불가 파손보험 옵션/보증금 및 침실 구성·취소 규정 확인 필요",
+          "checkNote": "실측 예약가능! 무료취소(1/16 전) €488.00 · 산츠역 도보 10분 · 엘베 · 스마트락 (€29 파손보험 옵션 확인)",
           "url": "https://www.airbnb.com/rooms/1602375221241156514?check_in=2027-01-17&check_out=2027-01-19&adults=5",
           "scores": {
             "senior": 81,
@@ -281,11 +269,11 @@
             "vibe": 83,
             "budget": 91
           },
-          "rank": 6
+          "rank": 4
         },
         {
           "id": "bcn-roma",
-          "rank": 8,
+          "rank": 7,
           "name": "Catalonia Roma",
           "source": "신규 발굴",
           "platform": "Booking.com",
@@ -303,7 +291,7 @@
         },
         {
           "id": "bcn-abba",
-          "rank": 9,
+          "rank": 8,
           "name": "Abba Sants (4★)",
           "source": "기존 시트",
           "platform": "Booking.com",
@@ -344,6 +332,11 @@
       ],
       "vetoes": [
         {
+          "name": "Beautiful 3BR Apt in Lyon Center (기존 1위)",
+          "source": "Booking.com 실측 매진 제외",
+          "reason": "2026-12-22 Booking.com 직접 조회 결과 2027-01-19~22 Sirha 박람회 기간 매진(Sold Out) 확인."
+        },
+        {
           "name": "기존 본선 에어비앤비 3곳 (Part-Dieu Loft · BnGo Le Coeur · Terreaux)",
           "source": "Airbnb MCP 실측 제외",
           "reason": "2027-01-19~22 Sirha Lyon 주간 실시간 조회 결과 3곳 모두 매진/예약 불가 확인."
@@ -371,24 +364,6 @@
       ],
       "finalists": [
         {
-          "id": "lyon-beautiful-3br",
-          "rank": 1,
-          "name": "Beautiful 3BR Apt in Lyon Center",
-          "source": "신규 발굴",
-          "platform": "Booking.com",
-          "type": "아파트 (3BR/2BA)",
-          "location": "1구 프레스킬 평지 (미술관 2분 · 오페라 4분)",
-          "specs": "3BR/2BA 97㎡ · 대형더블2+싱글1 (딱 5인) · 소파베드 불필요 · 8.8/10 (55건)",
-          "checkNote": "위치 9.6·직원 9.8. 예약 전 엘리베이터 유무와 3침대 배정(더블2+싱글1) 가능 여부 반드시 확인",
-          "scores": {
-            "senior": 89,
-            "logistics": 82,
-            "vibe": 96,
-            "budget": 90
-          },
-          "url": "https://www.booking.com/hotel/fr/beautiful-3br-apt-in-lyon-center.en-gb.html?checkin=2027-01-19&checkout=2027-01-22&group_adults=5&no_rooms=1"
-        },
-        {
           "id": "lyo-ab-lugdun",
           "name": "LUGDUN'HOME - Terreaux \"Saône side\"",
           "source": "Airbnb MCP 실시간",
@@ -405,25 +380,7 @@
             "vibe": 91,
             "budget": 95
           },
-          "rank": 2
-        },
-        {
-          "id": "lyon-staycity",
-          "rank": 3,
-          "name": "Staycity Aparthotels Lyon Rue Garibaldi",
-          "source": "신규 발굴",
-          "platform": "Booking.com",
-          "type": "아파트호텔 (2~3실)",
-          "location": "7구 평지 · 파르디외역 택시 8분 / 지하철 B선 직결",
-          "specs": "24h 리셉션·엘리베이터·휠체어 · 8.7/10 (814건, 청결 9.1) · 3실 시 소파 X",
-          "checkNote": "Sirha 폭등·개인호스트 취소 대비 최우선 무료취소 보험 (2실 시 1인 소파베드 발생 주의)",
-          "scores": {
-            "senior": 85,
-            "logistics": 88,
-            "vibe": 72,
-            "budget": 89
-          },
-          "url": "https://www.booking.com/hotel/fr/staycity-aparthotels-rue-garibaldi.html?checkin=2027-01-19&checkout=2027-01-22&group_adults=5&no_rooms=2"
+          "rank": 1
         },
         {
           "id": "lyo-ab-120m2",
@@ -442,7 +399,7 @@
             "vibe": 83,
             "budget": 86
           },
-          "rank": 4
+          "rank": 2
         },
         {
           "id": "lyo-ab-florian",
@@ -450,10 +407,10 @@
           "source": "Airbnb MCP 실시간",
           "platform": "Airbnb",
           "type": "역세권 아파트",
-          "livePrice": "실시간 €975 (3박)",
+          "livePrice": "실시간 €975 (3박 · 무료취소)",
           "location": "파르디외역 0.71km (도보 9분 · 폴 보퀴즈 시장 인근)",
           "specs": "4침대 / 1BA · 엘리베이터(132cm+) · 셀프체크인 · 무료 취소 · 평점 4.69(16)",
-          "checkNote": "매진된 Part-Dieu 로프트 대체(동선 91점 1위)! 단 욕실 1개·리뷰 16건 대비 €975 가격 부담 감안",
+          "checkNote": "실측 예약가능(1채 남음)! 파르디외역 9분 · 엘베 · 셀프체크인 · 무료취소 — Sirha Staycity(€2,453) 대비 €1,478 절감",
           "url": "https://www.airbnb.com/rooms/1775461482435476161?check_in=2027-01-19&check_out=2027-01-22&adults=5",
           "scores": {
             "senior": 74,
@@ -461,11 +418,11 @@
             "vibe": 75,
             "budget": 75
           },
-          "rank": 5
+          "rank": 3
         },
         {
           "id": "lyon-suite-terreaux",
-          "rank": 6,
+          "rank": 4,
           "name": "La Suite Terreaux",
           "source": "기존 시트",
           "platform": "Booking.com",
@@ -483,7 +440,7 @@
         },
         {
           "id": "lyon-nemea",
-          "rank": 7,
+          "rank": 5,
           "name": "Nemea Appart Hotel So Cloud Part-Dieu (4★)",
           "source": "기존 시트",
           "platform": "Booking.com",
@@ -498,6 +455,25 @@
             "budget": 78
           },
           "url": "https://www.booking.com/hotel/fr/nemea-appart-residence-so-cloud.en-gb.html?checkin=2027-01-19&checkout=2027-01-22&group_adults=5&no_rooms=3"
+        },
+        {
+          "id": "lyon-staycity",
+          "rank": 6,
+          "name": "Staycity Aparthotels Lyon Rue Garibaldi",
+          "source": "신규 발굴",
+          "platform": "Booking.com",
+          "type": "아파트호텔 (2~3실)",
+          "location": "7구 평지 · 파르디외역 택시 8분 / 지하철 B선 직결",
+          "specs": "24h 리셉션·엘리베이터·휠체어 · 8.7/10 (814건, 청결 9.1) · 3실 시 소파 X",
+          "checkNote": "Sirha 폭등 실측 €2,453(약 350만 원, 1/18 전 무료취소)! 예산 과다로 에어비앤비 대안(€794~€975) 대비 급락",
+          "scores": {
+            "senior": 85,
+            "logistics": 88,
+            "vibe": 72,
+            "budget": 45
+          },
+          "url": "https://www.booking.com/hotel/fr/staycity-aparthotels-rue-garibaldi.html?checkin=2027-01-19&checkout=2027-01-22&group_adults=5&no_rooms=2",
+          "livePrice": "실시간 €2,453 (2실 · 1/18전 무료취소)"
         }
       ]
     },
@@ -564,14 +540,15 @@
           "type": "아파트 (3BR/2BA)",
           "location": "구항구 정면 (1 Cours Jean Ballard · 지하철 2분)",
           "specs": "3BR/2BA 85㎡ · 킹1+대형더블2 · 소파베드 불필요 · 9.1/10 (37건, 위치 9.8·안락 9.4)",
-          "checkNote": "1층(계단 1개층), 전 침실 뒤편 배치로 항구 앞인데도 조용. 1/25 대로변 밴 상차 가능",
+          "checkNote": "실측 예약가능! 85㎡ 3BR(더블3)/2BA · 1층 확정 · 1/21 전 무료취소(1/19 결제) — 기존 추정 €512보다 높은 실측가 반영",
           "scores": {
             "senior": 93,
             "logistics": 91,
             "vibe": 96,
-            "budget": 89
+            "budget": 79
           },
-          "url": "https://www.booking.com/hotel/fr/le-balcon-du-vieux-port.en-gb.html?checkin=2027-01-22&checkout=2027-01-25&group_adults=5&no_rooms=1"
+          "url": "https://www.booking.com/hotel/fr/le-balcon-du-vieux-port.en-gb.html?checkin=2027-01-22&checkout=2027-01-25&group_adults=5&no_rooms=1",
+          "livePrice": "€970 무료취소(1/21전) · €884 환불불가"
         },
         {
           "id": "mrs-residence",
@@ -582,14 +559,15 @@
           "type": "호텔 (2~3실 조합)",
           "location": "구항구 북안 정면 대로변",
           "specs": "2~3객실 조합 · 소파베드 불필요 · 8.7+/10 · 노트르담·구항구 정면 뷰",
-          "checkNote": "24h 프런트·엘리베이터·짐 보관·대로변 승하차 완벽. 호텔 선호 시 1순위",
+          "checkNote": "실측 예약가능(2실)! 1/21 전 무료취소 · 구항구 뷰 4성급 · 24h 프런트 · 엘리베이터",
           "scores": {
             "senior": 86,
             "logistics": 88,
             "vibe": 88,
-            "budget": 82
+            "budget": 70
           },
-          "url": "https://www.booking.com/hotel/fr/hotel-la-residence-du-vieux-port.html?checkin=2027-01-22&checkout=2027-01-25&group_adults=5&no_rooms=2"
+          "url": "https://www.booking.com/hotel/fr/hotel-la-residence-du-vieux-port.html?checkin=2027-01-22&checkout=2027-01-25&group_adults=5&no_rooms=2",
+          "livePrice": "€1,608 무료취소(1/21전) · €1,278 세미"
         },
         {
           "id": "mrs-staycity",
@@ -740,10 +718,10 @@
           "source": "Airbnb MCP 실시간",
           "platform": "Airbnb",
           "type": "단층 독채 빌라",
-          "livePrice": "실시간 €465 (3박)",
+          "livePrice": "실시간 €465 (1/11전 무료취소 · 오늘 €0)",
           "location": "아비뇽 3.24km (차량 7분 · 프로방스 드라이브 최적 허브)",
           "specs": "완전 단층(계단 0) · 4BR(140×190 더블 3 + 90×190 2층침대 2, 소파베드 0) · 욕실 2 + 화장실 3 · 주차 3대 · 11~2월 벽난로 가동 · 평점 5.00(34)",
-          "checkNote": "★전 구간 통합 1위(95.25점)★ 1월 벽난로 사용 가능·소파베드 0 확인! 결제 전 무료취소 기한만 확인",
+          "checkNote": "★전 구간 통합 1위★ 1/11 전 100% 무료취소(1/18 전 부분환불) · 11~2월 벽난로 가동(야외 온수풀은 3월말~10월말 한정) · 단층/소파베드 0",
           "url": "https://www.airbnb.com/rooms/1404349613230861029?check_in=2027-01-25&check_out=2027-01-28&adults=5",
           "scores": {
             "senior": 96,
@@ -759,10 +737,10 @@
           "source": "Airbnb MCP 실시간",
           "platform": "Airbnb",
           "type": "빌뇌브 독채 빌라",
-          "livePrice": "실시간 €683 (3박)",
+          "livePrice": "실시간 €683 (1/20전 무료취소 · 오늘 €0)",
           "location": "빌뇌브 레자비뇽 2.98km (아비뇽 강 건너 차량 5~7분)",
           "specs": "100㎡ 독채 · 3BR(160×200 퀸 2 + 90×190 싱글 2, 소파베드 0) · 욕실 2 · 체크인 17:00~ / ~11:00 · 무료주차 · 평점 5.00(27)",
-          "checkNote": "소파베드 0 확인! 아비뇽 5분·퐁뒤가르 30분·레보 35분·고르드 50분, 단층 빌라 만석 시 최강 2순위",
+          "checkNote": "1/20 전 100% 무료취소! 100㎡ 3BR(퀸2+싱글2, 소파베드 0) · 2BA · 무료 야외주차 · 빌뇌브 5분",
           "url": "https://www.airbnb.com/rooms/1439895970175326512?check_in=2027-01-25&check_out=2027-01-28&adults=5",
           "scores": {
             "senior": 89,
@@ -778,10 +756,10 @@
           "source": "Airbnb MCP 실시간",
           "platform": "Airbnb",
           "type": "정통 프로방스 마스",
-          "livePrice": "실시간 €1,112 (3박)",
+          "livePrice": "실시간 €1,112 (12/26전 무료취소!)",
           "location": "아비뇽 외곽 7.9km (프로방스 전원 석조 마스 · 3박 연박)",
           "specs": "190㎡ 석조 마스 · 5BR(180×200 킹 3개 싱글 분리 가능! + 160×200 퀸 1 + 140×190·싱글 2) · 5.5BA(전용욕실 4) · 무료주차 · 평점 5.00(61)",
-          "checkNote": "감성 99점! 5명 전원 1인 1실·전용욕실·트윈 분리·라클렛 완비 — 기존 Trevouse(€1,385) 대비 €273 저렴한 완벽 상위호환",
+          "checkNote": "주의: 무료취소 마감 12/26 임박! 190㎡ 5BR(킹3 트윈분리 가능)/5.5BA · 감성 99점 인생 프로방스 마스",
           "url": "https://www.airbnb.com/rooms/50370559?check_in=2027-01-25&check_out=2027-01-28&adults=5",
           "scores": {
             "senior": 93,
@@ -927,6 +905,11 @@
       ],
       "vetoes": [
         {
+          "name": "Large apartment with AC, terrace and parking (기존 1위)",
+          "source": "Booking.com 실측 매진 제외",
+          "reason": "2026-12-22 Booking.com 직접 조회 결과 2027-01-28~30 매진(Sold Out) 확인."
+        },
+        {
           "name": "Duplex T4 Hyper centre Terrace (€368)",
           "source": "수면 VETO",
           "reason": "생로크역 2분·€368 초저가이나 엘리베이터 없음(LIFT=X) + 복층 내부 계단 + 욕실 1개(5인) 3중고로 어르신 야간 안전 위험."
@@ -949,44 +932,27 @@
       ],
       "finalists": [
         {
-          "id": "mpl-large-ac",
-          "rank": 1,
-          "name": "Large apartment with AC, terrace and parking",
-          "source": "신규 발굴",
-          "platform": "Booking.com",
-          "type": "아파트 (3BR/2BA)",
-          "location": "중심부 (16 Rue du Dahlia · 코메디 도보권)",
-          "specs": "3BR/2BA 120㎡ · 침대 4개 · 소파베드 불필요 · 엘리베이터·휠체어·전용주차 · 9.7/10 (23건)",
-          "checkNote": "위치 9.8·안락함 9.8·직원 10.0. 1/28 밴 주차 전고 확인 + 1/30 역 근처 유료 짐보관 이용",
-          "scores": {
-            "senior": 94,
-            "logistics": 86,
-            "vibe": 96,
-            "budget": 86
-          },
-          "url": "https://www.booking.com/hotel/fr/large-apartment-with-terrace-and-parking.en-gb.html?checkin=2027-01-28&checkout=2027-01-30&group_adults=5&no_rooms=1"
-        },
-        {
           "id": "mpl-oceania",
-          "rank": 2,
+          "rank": 1,
           "name": "Hôtel Oceania Le Métropole (4★)",
           "source": "신규 발굴",
           "platform": "Booking.com",
           "type": "클래식 4★ 호텔 (2~3실)",
           "location": "생로슈역 · 코메디 광장 도보 4분",
           "specs": "커넥팅/2~3실 조합 · 전용 유료주차(사전 전화) · 24h·무료 짐보관 · 8.6/10 (1,123건)",
-          "checkNote": "12시 체크아웃 + 16:28 열차 전까지 무료 짐 보관·정원 휴식 완벽. 주차장 밴 진입 사전 전화 확인",
+          "checkNote": "★몽펠리에 예약가능 1위★ 1/27 전 무료취소(2실 Comfort+Prestige) · 역 4분 · 전용주차 · 1/30 16:28 열차 전 24h 무료 짐보관 완벽!",
           "scores": {
             "senior": 89,
             "logistics": 94,
             "vibe": 89,
             "budget": 87
           },
-          "url": "https://www.booking.com/hotel/fr/montpellier-clos-rene.html?checkin=2027-01-28&checkout=2027-01-30&group_adults=5&no_rooms=2"
+          "url": "https://www.booking.com/hotel/fr/montpellier-clos-rene.html?checkin=2027-01-28&checkout=2027-01-30&group_adults=5&no_rooms=2",
+          "livePrice": "€752 무료취소(1/27전) · €678 환불불가"
         },
         {
           "id": "mpl-bw",
-          "rank": 3,
+          "rank": 2,
           "name": "Best Western Plus Comedie Saint Roch",
           "source": "기존 시트",
           "platform": "Booking.com",
@@ -1004,7 +970,7 @@
         },
         {
           "id": "mpl-antigone",
-          "rank": 4,
+          "rank": 3,
           "name": "Appartement Premium 4 Stars - Antigone",
           "source": "신규 발굴",
           "platform": "Booking.com",
@@ -1037,7 +1003,7 @@
             "vibe": 92,
             "budget": 83
           },
-          "rank": 5
+          "rank": 4
         },
         {
           "id": "mpl-ab-belvedere",
@@ -1056,11 +1022,11 @@
             "vibe": 87,
             "budget": 89
           },
-          "rank": 6
+          "rank": 5
         },
         {
           "id": "mpl-carcassonne-logis",
-          "rank": 7,
+          "rank": 6,
           "name": "[카르카손 1박] Le Logis des Remparts (성채 내부)",
           "source": "신규 발굴",
           "platform": "Booking.com",
@@ -1093,11 +1059,11 @@
             "vibe": 83,
             "budget": 78
           },
-          "rank": 8
+          "rank": 7
         },
         {
           "id": "mpl-carcassonne-donjon",
-          "rank": 9,
+          "rank": 8,
           "name": "[카르카손 1박] Hôtel Le Donjon (4★, 성채 내부)",
           "source": "신규 발굴",
           "platform": "Booking.com",
@@ -1115,7 +1081,7 @@
         },
         {
           "id": "mpl-adagio",
-          "rank": 10,
+          "rank": 9,
           "name": "Aparthotel Adagio access Montpellier Centre",
           "source": "기존 시트",
           "platform": "Booking.com",
@@ -1130,6 +1096,25 @@
             "budget": 88
           },
           "url": "https://www.booking.com/hotel/fr/aparthotel-adagio-access-montpellier-centre.fr.html?checkin=2027-01-28&checkout=2027-01-30&group_adults=5&no_rooms=2"
+        },
+        {
+          "id": "mpl-spacieux-t4",
+          "name": "Spacieux T4 familial quartier gare",
+          "source": "신규 발굴",
+          "platform": "Booking.com",
+          "type": "역세권 3BR",
+          "livePrice": "실시간 €362 (1/23전 무료취소)",
+          "location": "생로크역 250~300m (도보 4분)",
+          "specs": "76㎡ 3BR(더블 3개, 단 3번 방은 2번 방 통과 작은 계단 메자닌!) · 1BA · 엘리베이터 없음 · 유료주차",
+          "checkNote": "€362·1/23 전 무료취소 저가이나 ① 2번 방 통과 메자닌 계단 ② 욕실 1개 ③ 노엘베 ④ 주차·짐보관 별도(실질 €410+)",
+          "url": "https://www.booking.com/hotel/fr/spacieux-t3-quartier-gare.html?checkin=2027-01-28&checkout=2027-01-30&group_adults=5&no_rooms=1&selected_currency=EUR",
+          "scores": {
+            "senior": 62,
+            "logistics": 74,
+            "vibe": 78,
+            "budget": 88
+          },
+          "rank": 10
         }
       ]
     }
