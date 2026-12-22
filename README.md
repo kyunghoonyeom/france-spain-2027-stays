@@ -1,2 +1,6 @@
-# france-spain-2027-stays
-2027 South of France &amp; Barcelona 5-Adult Family Trip — Multi-Agent Accommodation Debate &amp; Full Candidate Explorer
+# 2027 남프랑스·바르셀로나 5인 숙소 심사 보고서
+
+성인 5명(B안 미식·기차 코스, 2027.01.17 ~ 01.30 13박) 가족여행 숙소 172곳(기존 후보 95곳 + 신규 발굴 77곳)을 대상으로 4명의 전문 비평가 에이전트가 2라운드 교차 반박 토론을 거쳐 산출한 최종 랭킹과 전체 탐색기입니다.
+
+- **라이브 페이지**: https://kyunghoonyeom.github.io/france-spain-2027-stays/
+- 개인 예약 주소 및 결제 정보는 공개 페이지에서 제외되어 있습니다.
