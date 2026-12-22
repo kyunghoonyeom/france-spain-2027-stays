@@ -1,0 +1,119 @@
+{
+  "categories": [
+    {
+      "id": "taxi",
+      "label": "택시 · 이동",
+      "cards": [
+        {
+          "title": "이 주소로 가주세요",
+          "fr": "Bonjour, pouvez-vous nous emmener à cette adresse, s'il vous plaît ?",
+          "frPron": "봉주르, 푸베 부 누 장므네 아 세트 아드레스, 실 부 플레?",
+          "es": "Hola, ¿nos puede llevar a esta dirección, por favor?",
+          "esPron": "올라, 노스 푸에데 예바르 아 에스타 디렉시온, 포르 파보르?"
+        },
+        {
+          "title": "성인 5명인데 큰 택시 있나요?",
+          "fr": "Nous sommes 5 adultes avec des bagages. Avez-vous un grand taxi (van) ?",
+          "frPron": "누 솜 생크 아뒬트 아베크 데 바가주. 아베 부 앙 그랑 택시(반)?",
+          "es": "Somos 5 adultos con maletas. ¿Tiene un taxi grande?",
+          "esPron": "소모스 싱코 아둘토스 콘 말레타스. 티에네 운 딱시 그란데?"
+        },
+        {
+          "title": "카드 결제 가능한가요?",
+          "fr": "Est-ce que je peux payer par carte bancaire ?",
+          "frPron": "에스 크 쥬 쁘 페예 파르 카르트 방케르?",
+          "es": "¿Puedo pagar con tarjeta?",
+          "esPron": "푸에도 파가르 콘 타르헤타?"
+        }
+      ]
+    },
+    {
+      "id": "van",
+      "label": "주차 · 렌터카",
+      "cards": [
+        {
+          "title": "9인승 밴 높이(2m+) 주차 가능?",
+          "fr": "Est-ce que ce parking accepte un van de 2 mètres de haut ?",
+          "frPron": "에스 크 스 파르킹 악셉트 앙 반 드 되 메트르 드 오?",
+          "es": "¿Acepta este aparcamiento una furgoneta de 2 metros de altura?",
+          "esPron": "아셉타 에스테 아파르카미엔토 우나 푸르고네타 데 도스 메트로스 데 알투라?"
+        },
+        {
+          "title": "경유(디젤) / 휘발유 확인",
+          "fr": "C'est du diesel (gazole) ou de l'essence ?",
+          "frPron": "세 뒤 디젤(가졸) 우 드 레상스?",
+          "es": "¿Es diésel o gasolina?",
+          "esPron": "에스 디에셀 오 가솔리나?"
+        },
+        {
+          "title": "만땅 채워주세요 / 영수증 주세요",
+          "fr": "Le plein, s'il vous plaît. Puis-je avoir le reçu ?",
+          "frPron": "르 플랭, 실 부 플레. 퓌주 아부아르 르 르쉬?",
+          "es": "Lleno, por favor. ¿Me da el recibo?",
+          "esPron": "예노, 포르 파보르. 메 다 엘 레시보?"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "label": "식당 · 주문",
+      "cards": [
+        {
+          "title": "성인 5명 자리 있나요?",
+          "fr": "Bonjour, une table pour 5 personnes, s'il vous plaît.",
+          "frPron": "봉주르, 윈 타블 푸르 생크 페르손, 실 부 플레.",
+          "es": "Hola, una mesa para 5 personas, por favor.",
+          "esPron": "올라, 우나 메사 파라 싱코 페르소나스, 포르 파보르."
+        },
+        {
+          "title": "수돗물(무료 물) 부탁해요",
+          "fr": "Une carafe d'eau, s'il vous plaît.",
+          "frPron": "윈 카라프 도, 실 부 플레.",
+          "es": "Una jarra de agua del grifo, por favor.",
+          "esPron": "우나 하라 데 아구아 델 그리포, 포르 파보르."
+        },
+        {
+          "title": "계산서 부탁드립니다",
+          "fr": "L'addition, s'il vous plaît.",
+          "frPron": "라디시옹, 실 부 플레.",
+          "es": "La cuenta, por favor.",
+          "esPron": "라 쿠엔타, 포르 파보르."
+        },
+        {
+          "title": "고수 / 강한 향신료 빼주세요",
+          "fr": "Sans coriandre et pas trop salé, s'il vous plaît.",
+          "frPron": "상 코리앙드르 에 파 트로 살레, 실 부 플레.",
+          "es": "Sin cilantro y no muy salado, por favor.",
+          "esPron": "신 실란트로 이 노 무이 살라도, 포르 파보르."
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "label": "숙소 · 도움",
+      "cards": [
+        {
+          "title": "체크인 전/후 짐 보관 가능한가요?",
+          "fr": "Pouvons-nous laisser nos bagages avant le check-in / après le check-out ?",
+          "frPron": "푸봉 누 레세 노 바가주 아방 르 체크인 / 아프레 르 체크아웃?",
+          "es": "¿Podemos dejar las maletas antes del check-in / después del check-out?",
+          "esPron": "포데모스 데하르 라스 말레타스 안테스 델 체크인 / 데스푸에스 델 체크아웃?"
+        },
+        {
+          "title": "난방이 잘 안 돼요 / 온도 올려주세요",
+          "fr": "Le chauffage ne fonctionne pas bien. Pouvez-vous l'augmenter ?",
+          "frPron": "르 쇼파주 느 퐁크시온 파 비앙. 푸베 부 로그망테?",
+          "es": "La calefacción no funciona bien. ¿Puede subirla?",
+          "esPron": "라 칼레팍시온 노 푼시오나 비엔. 푸에데 수비를라?"
+        },
+        {
+          "title": "도와주세요 / 경찰·응급실 불러주세요",
+          "fr": "Aidez-moi, s'il vous plaît ! Appelez le 112.",
+          "frPron": "에데 무아, 실 부 플레! 아플레 르 엉-엉-되.",
+          "es": "¡Ayúdeme, por favor! Llame al 112.",
+          "esPron": "아유데메, 포르 파보르! 야메 알 우노 우노 도스."
+        }
+      ]
+    }
+  ]
+}

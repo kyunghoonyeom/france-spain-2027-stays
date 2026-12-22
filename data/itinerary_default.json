@@ -1,0 +1,212 @@
+{
+  "updatedAt": "2026-12-22",
+  "days": [
+    {
+      "day": 1,
+      "date": "2027-01-17",
+      "dow": "일",
+      "cityId": "barcelona",
+      "cityLabel": "바르셀로나",
+      "sunset": "17:48",
+      "weather": "평균 6–13°C · 맑거나 구름 조금",
+      "items": [
+        { "id": "d1-1", "time": "14:00", "title": "바르셀로나 도착 · 산츠역 이동", "cat": "move", "loc": "BCN 공항 → Barcelona-Sants", "lat": 41.37909, "lng": 2.14011, "fixed": true, "memo": "택시 또는 공항버스 이용 (5인 대형 짐 시 택시 2대 권장)" },
+        { "id": "d1-2", "time": "15:00", "title": "숙소 체크인 및 짐 보관", "cat": "stay", "loc": "선택 숙소 기준", "isCityStay": true, "fixed": true, "memo": "체크인 전이면 리셉션·호스트 짐 보관 요청" },
+        { "id": "d1-3", "time": "16:30", "title": "에스파냐 광장 · 몬주익 언덕 일몰 산책", "cat": "spot", "loc": "Plaça d'Espanya", "lat": 41.37509, "lng": 2.14908, "fixed": false, "memo": "1월 일몰이 빠르므로 해 지기 전 아레나 전망대 추천" },
+        { "id": "d1-4", "time": "19:00", "title": "가족 첫 저녁 · 타파스 & 빠에야", "cat": "food", "loc": "Sants / Eixample 인근", "lat": 41.3785, "lng": 2.1445, "fixed": false, "memo": "스페인은 저녁 19:30~20:00 오픈 식당이 많음" }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2027-01-18",
+      "dow": "월",
+      "cityId": "barcelona",
+      "cityLabel": "바르셀로나",
+      "sunset": "17:49",
+      "weather": "평균 6–13°C · 도보 관광 쾌적",
+      "items": [
+        { "id": "d2-1", "time": "09:30", "title": "사그라다 파밀리아 관람", "cat": "spot", "loc": "Carrer de Mallorca, 401", "lat": 41.40363, "lng": 2.17436, "fixed": true, "memo": "사전 타임슬롯 티켓 예매 필수 (오전 스테인드글라스 채광)" },
+        { "id": "d2-2", "time": "12:30", "title": "에이샴플라 점심 식사", "cat": "food", "loc": "Eixample", "lat": 41.3917, "lng": 2.1649, "fixed": false, "memo": "카사 바트요·카사 밀라 방면 이동하며 식사" },
+        { "id": "d2-3", "time": "14:30", "title": "그라시아 거리 · 가우디 건축 산책", "cat": "spot", "loc": "Passeig de Gràcia", "lat": 41.3917, "lng": 2.1649, "fixed": false, "memo": "평지 위주로 부모님·가족 동선 편안함" },
+        { "id": "d2-4", "time": "18:00", "title": "고딕 지구 · 보케리아 주변 산책 & 저녁", "cat": "food", "loc": "Barri Gòtic", "lat": 41.3833, "lng": 2.176, "fixed": false, "memo": "저녁 후 산츠역 복귀 전 내일 아침 08:14 기차 준비" }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2027-01-19",
+      "dow": "화",
+      "cityId": "lyon",
+      "cityLabel": "리옹",
+      "sunset": "17:27",
+      "weather": "평균 0–7°C · 방한 외투 필수",
+      "items": [
+        { "id": "d3-1", "time": "08:14", "title": "바르셀로나 산츠역 → 리옹 파르디외역 (AVE)", "cat": "move", "loc": "Renfe AVE 09737 · 직통 5h 6m", "lat": 41.37909, "lng": 2.14011, "fixed": true, "memo": "07:40까지 역 도착, 여권·QR 티켓 준비" },
+        { "id": "d3-2", "time": "13:20", "title": "리옹 파르디외역 도착 · 숙소 이동", "cat": "move", "loc": "Lyon Part-Dieu", "lat": 45.76056, "lng": 4.85942, "fixed": true, "memo": "Sirha Lyon 박람회 직전 주간이라 시내 혼잡 확인" },
+        { "id": "d3-3", "time": "15:00", "title": "리옹 숙소 체크인", "cat": "stay", "loc": "선택 숙소 기준", "isCityStay": true, "fixed": true, "memo": "난방 작동·엘리베이터·3침대 세팅 확인" },
+        { "id": "d3-4", "time": "16:30", "title": "테로 광장 · 프레스킬 산책", "cat": "spot", "loc": "Place des Terreaux", "lat": 45.76765, "lng": 4.83349, "fixed": false, "memo": "리옹 미술관 외관·시청·오페라 하우스 야경" },
+        { "id": "d3-5", "time": "19:00", "title": "리옹 전통 부숑(Bouchon) 저녁", "cat": "food", "loc": "Presqu'île / Vieux Lyon", "lat": 45.7646, "lng": 4.8286, "fixed": false, "memo": "5인 테이블 사전 예약 권장" }
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2027-01-20",
+      "dow": "수",
+      "cityId": "lyon",
+      "cityLabel": "리옹",
+      "sunset": "17:29",
+      "weather": "평균 0–7°C · 실내 박물관 병행",
+      "items": [
+        { "id": "d4-1", "time": "09:30", "title": "푸르비에르 대성당 · 전망대 (푸니쿨라)", "cat": "spot", "loc": "Basilique Notre-Dame de Fourvière", "lat": 45.76233, "lng": 4.82246, "fixed": false, "memo": "경사 구간은 케이블카(푸니쿨라) 이용해 편하게 이동" },
+        { "id": "d4-2", "time": "12:00", "title": "폴 보퀴즈 시장 점심 · 미식 구경", "cat": "food", "loc": "Halles de Lyon Paul Bocuse", "lat": 45.7631, "lng": 4.8505, "fixed": false, "memo": "치즈·샤퀴테리·해산물·디저트 구경하기 좋음" },
+        { "id": "d4-3", "time": "14:30", "title": "벨쿠르 광장 · 리옹 구시가지 트라불", "cat": "spot", "loc": "Place Bellecour", "lat": 45.75781, "lng": 4.83201, "fixed": false, "memo": "손강변 평지 산책 코스" },
+        { "id": "d4-4", "time": "19:00", "title": "저녁 식사 & 리옹 야경 감상", "cat": "food", "loc": "Presqu'île", "lat": 45.7618, "lng": 4.8355, "fixed": false, "memo": "저녁 후 강변 조명 산책" }
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2027-01-21",
+      "dow": "목",
+      "cityId": "lyon",
+      "cityLabel": "리옹",
+      "sunset": "17:30",
+      "weather": "평균 0–6°C · 당일치기 근교",
+      "items": [
+        { "id": "d5-1", "time": "09:00", "title": "리옹 ↔ 본(Beaune) TER 왕복 당일치기", "cat": "move", "loc": "Lyon Part-Dieu → Beaune (1h 45m)", "lat": 45.76056, "lng": 4.85942, "fixed": true, "memo": "자유석 TER · 일 19편 운행 (매진 걱정 없음)" },
+        { "id": "d5-2", "time": "11:00", "title": "오스피스 드 본(Hospices de Beaune) 관람", "cat": "spot", "loc": "Beaune", "lat": 47.0221, "lng": 4.8367, "fixed": false, "memo": "부르고뉴 와인 중심지 대표 랜드마크" },
+        { "id": "d5-3", "time": "13:00", "title": "본 구시가지 점심 & 와이너리 시음", "cat": "food", "loc": "Centre-ville Beaune", "lat": 47.0245, "lng": 4.8386, "fixed": false, "memo": "와인 구매 시 기내용/위탁 수하물 포장 확인" },
+        { "id": "d5-4", "time": "17:00", "title": "리옹 복귀 · 짐 정리", "cat": "move", "loc": "Lyon Part-Dieu", "lat": 45.76056, "lng": 4.85942, "fixed": false, "memo": "내일 마르세유행 TGV 이동 준비" }
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2027-01-22",
+      "dow": "금",
+      "cityId": "marseille",
+      "cityLabel": "마르세유",
+      "sunset": "17:38",
+      "weather": "평균 4–12°C · 바닷바람 주의",
+      "items": [
+        { "id": "d6-1", "time": "10:00", "title": "리옹 파르디외 → 마르세유 생샤를 (TGV)", "cat": "move", "loc": "TGV INOUI / OUIGO · 약 1h 40m", "lat": 43.3027, "lng": 5.38067, "fixed": true, "memo": "오전~낮 매시간 직통 운행, 예약 확정 시간으로 수정" },
+        { "id": "d6-2", "time": "13:00", "title": "마르세유 숙소 체크인", "cat": "stay", "loc": "선택 숙소 기준", "isCityStay": true, "fixed": true, "memo": "구항구 접근성 및 야간 소음 차단 확인" },
+        { "id": "d6-3", "time": "15:00", "title": "구항구(Vieux-Port) · 파니에 지구 산책", "cat": "spot", "loc": "Vieux-Port de Marseille", "lat": 43.2951, "lng": 5.37444, "fixed": false, "memo": "어시장·올드포트 항구뷰와 일몰 감상" },
+        { "id": "d6-4", "time": "19:00", "title": "부야베스(Bouillabaisse) 저녁 식사", "cat": "food", "loc": "Vieux-Port 인근", "lat": 43.2943, "lng": 5.3731, "fixed": false, "memo": "5인 예약 권장 (대표 전통 식당은 며칠 전 예약)" }
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2027-01-23",
+      "dow": "토",
+      "cityId": "marseille",
+      "cityLabel": "마르세유",
+      "sunset": "17:39",
+      "weather": "평균 4–12°C · 지중해 햇살",
+      "items": [
+        { "id": "d7-1", "time": "09:30", "title": "노트르담 드 라 가르드 대성당 전망", "cat": "spot", "loc": "Notre-Dame de la Garde", "lat": 43.284, "lng": 5.3712, "fixed": false, "memo": "언덕이 가파르므로 버스 60번 또는 택시 이용" },
+        { "id": "d7-2", "time": "12:30", "title": "구항구 점심 & 휴식", "cat": "food", "loc": "Vieux-Port", "lat": 43.2951, "lng": 5.37444, "fixed": false, "memo": "점심 후 카페 여유" },
+        { "id": "d7-3", "time": "14:30", "title": "뮤셈(MuCEM) · 생장 요새 산책", "cat": "spot", "loc": "MuCEM Marseille", "lat": 43.2968, "lng": 5.3611, "fixed": false, "memo": "바닷가 평지 보행교와 현대 건축" }
+      ]
+    },
+    {
+      "day": 8,
+      "date": "2027-01-24",
+      "dow": "일",
+      "cityId": "marseille",
+      "cityLabel": "마르세유",
+      "sunset": "17:40",
+      "weather": "평균 5–12°C · 해안 바람 확인",
+      "items": [
+        { "id": "d8-1", "time": "09:30", "title": "마르세유 ↔ 카시스(Cassis) TER 당일치기", "cat": "move", "loc": "SNCF TER · 편도 약 22분", "lat": 43.214, "lng": 5.5376, "fixed": false, "memo": "일 30편 운행, 역→항구 셔틀/택시 이용" },
+        { "id": "d8-2", "time": "11:00", "title": "카시스 항구 & 칼랑크 유람선/산책", "cat": "spot", "loc": "Port de Cassis", "lat": 43.214, "lng": 5.5376, "fixed": false, "memo": "겨울철 유람선은 당일 날씨·파도 따라 운항 여부 확인" },
+        { "id": "d8-3", "time": "13:00", "title": "카시스 해산물 점심", "cat": "food", "loc": "Cassis", "lat": 43.2148, "lng": 5.5391, "fixed": false, "memo": "맑은 날 테라스 좌석 추천" },
+        { "id": "d8-4", "time": "16:30", "title": "마르세유 복귀 · 내일 밴 픽업 준비", "cat": "check", "loc": "마르세유 숙소", "lat": 43.2951, "lng": 5.37444, "fixed": false, "memo": "국제운전면허증·신용카드(보증금)·여권 준비" }
+      ]
+    },
+    {
+      "day": 9,
+      "date": "2027-01-25",
+      "dow": "월",
+      "cityId": "avignon",
+      "cityLabel": "아비뇽",
+      "sunset": "17:41",
+      "weather": "평균 2–10°C · 미스트랄 바람 대비",
+      "items": [
+        { "id": "d9-1", "time": "10:00", "title": "9인승 자동 밴 픽업 (Alamo)", "cat": "move", "loc": "Marseille Saint-Charles역", "lat": 43.3027, "lng": 5.38067, "fixed": true, "memo": "차량 외관·유리·타이어 사진/영상 꼼꼼히 촬영 후 출발" },
+        { "id": "d9-2", "time": "11:00", "title": "엑상프로방스 경유 · 점심 & 라 로통드 산책", "cat": "spot", "loc": "Aix-en-Provence La Rotonde", "lat": 43.52635, "lng": 5.44538, "fixed": false, "memo": "공영 지하주차장(Parking Rotonde) 이용 시 대형 밴 차고 높이(1.9m+) 확인" },
+        { "id": "d9-3", "time": "15:30", "title": "아비뇽 숙소 도착 · 체크인 & 무료 주차", "cat": "stay", "loc": "선택 숙소 기준", "isCityStay": true, "fixed": true, "memo": "대형 밴 진입 폭·주차 공간 확인" },
+        { "id": "d9-4", "time": "18:00", "title": "근교 마트 장보기 · 숙소 저녁", "cat": "food", "loc": "Avignon 인근", "lat": 43.949, "lng": 4.805, "fixed": false, "memo": "프로방스 치즈·바게트·과일·와인" }
+      ]
+    },
+    {
+      "day": 10,
+      "date": "2027-01-26",
+      "dow": "화",
+      "cityId": "avignon",
+      "cityLabel": "아비뇽",
+      "sunset": "17:42",
+      "weather": "평균 2–10°C · 드라이브 최적",
+      "items": [
+        { "id": "d10-1", "time": "09:30", "title": "아비뇽 교황청(Palais des Papes) 관람", "cat": "spot", "loc": "Place du Palais", "lat": 43.95081, "lng": 4.80756, "fixed": false, "memo": "히스토패드(태블릿) 가이드 대여 추천" },
+        { "id": "d10-2", "time": "12:00", "title": "아비뇽 성벽 안 구시가지 점심", "cat": "food", "loc": "Intra-Muros Avignon", "lat": 43.9487, "lng": 4.806, "fixed": false, "memo": "생베네제 다리(아비뇽 다리) 도보 연계" },
+        { "id": "d10-3", "time": "14:30", "title": "퐁 뒤 가르(Pont du Gard) 드라이브", "cat": "spot", "loc": "Pont du Gard (차량 약 30분)", "lat": 43.9476, "lng": 4.535, "fixed": false, "memo": "로마 수도교 야외 주차장 넓어 9인승 밴 편안함" }
+      ]
+    },
+    {
+      "day": 11,
+      "date": "2027-01-27",
+      "dow": "수",
+      "cityId": "avignon",
+      "cityLabel": "아비뇽",
+      "sunset": "17:43",
+      "weather": "평균 2–10°C · 뤼베롱 마을 드라이브",
+      "items": [
+        { "id": "d11-1", "time": "09:30", "title": "고르드(Gordes) 전망대 & 마을 산책", "cat": "spot", "loc": "Gordes", "lat": 43.9114, "lng": 5.2004, "fixed": false, "memo": "마을 초입 야외 주차장 이용" },
+        { "id": "d11-2", "time": "12:30", "title": "루시옹(Roussillon) 오커 절벽 & 점심", "cat": "food", "loc": "Roussillon", "lat": 43.9022, "lng": 5.2929, "fixed": false, "memo": "붉은 흙빛 마을 풍경 · 해 지기 전 귀가 여유" },
+        { "id": "d11-3", "time": "15:30", "title": "릴 쉬르 라 소르그(선택 경유)", "cat": "spot", "loc": "L'Isle-sur-la-Sorgue", "lat": 43.9195, "lng": 5.0518, "fixed": false, "memo": "수차 마을 산책 후 아비뇽 숙소 복귀" }
+      ]
+    },
+    {
+      "day": 12,
+      "date": "2027-01-28",
+      "dow": "목",
+      "cityId": "montpellier",
+      "cityLabel": "몽펠리에",
+      "sunset": "17:48",
+      "weather": "평균 3–11°C · 온화한 지중해 기후",
+      "items": [
+        { "id": "d12-1", "time": "10:00", "title": "아비뇽 출발 → 몽펠리에 드라이브", "cat": "move", "loc": "약 1시간 15분 (A9 고속도로)", "lat": 43.60474, "lng": 3.88069, "fixed": false, "memo": "고속도로 톨게이트(Péage) 비접촉 카드 준비" },
+        { "id": "d12-2", "time": "14:00", "title": "몽펠리에 숙소 체크인 & 1박 주차", "cat": "stay", "loc": "선택 숙소 기준", "isCityStay": true, "fixed": true, "memo": "9인승 밴 주차 높이·출입 시간 확인" },
+        { "id": "d12-3", "time": "15:30", "title": "코메디 광장 · 에퀴송 구시가지 산책", "cat": "spot", "loc": "Place de la Comédie", "lat": 43.60852, "lng": 3.87946, "fixed": false, "memo": "트램과 보행자 광장이 깔끔한 남프랑스 대학도시" },
+        { "id": "d12-4", "time": "19:00", "title": "몽펠리에 저녁 식사", "cat": "food", "loc": "L'Écusson", "lat": 43.6105, "lng": 3.8768, "fixed": false, "memo": "해산물 또는 남프랑스 가정식" }
+      ]
+    },
+    {
+      "day": 13,
+      "date": "2027-01-29",
+      "dow": "금",
+      "cityId": "montpellier",
+      "cityLabel": "몽펠리에",
+      "sunset": "17:49",
+      "weather": "평균 3–11°C · 카르카손 성채",
+      "items": [
+        { "id": "d13-1", "time": "09:00", "title": "카르카손 중세 성채 드라이브", "cat": "spot", "loc": "Cité de Carcassonne (차량 약 1h 45m)", "lat": 43.2066, "lng": 2.36386, "fixed": false, "memo": "성채 밖 대형 주차장(P0/P1) 주차 후 도보 입장" },
+        { "id": "d13-2", "time": "12:30", "title": "카르카손 점심 · 카술레(Cassoulet)", "cat": "food", "loc": "La Cité", "lat": 43.2068, "lng": 2.3632, "fixed": false, "memo": "지역 명물 콩·오리고기 스튜" },
+        { "id": "d13-3", "time": "17:00", "title": "몽펠리에 복귀 · 주유 후 밴 반납", "cat": "move", "loc": "Montpellier Saint-Roch역", "lat": 43.60474, "lng": 3.88069, "fixed": true, "memo": "반납 전 주유 영수증 보관 · 외관 촬영 · 반납 확인서 수령" },
+        { "id": "d13-4", "time": "19:30", "title": "가족 마지막 만찬", "cat": "food", "loc": "Place de la Comédie 인근", "lat": 43.60852, "lng": 3.87946, "fixed": false, "memo": "여행 정산 및 짐 마무리" }
+      ]
+    },
+    {
+      "day": 14,
+      "date": "2027-01-30",
+      "dow": "토",
+      "cityId": "montpellier",
+      "cityLabel": "몽펠리에 → 바르셀로나",
+      "sunset": "17:50",
+      "weather": "이동일 · 체크아웃 후 짐 보관",
+      "items": [
+        { "id": "d14-1", "time": "10:00", "title": "체크아웃 및 5인 짐 보관", "cat": "check", "loc": "몽펠리에 숙소 / 역 근처", "isCityStay": true, "fixed": true, "memo": "오후 열차 전까지 짐 보관 위치 미리 확정" },
+        { "id": "d14-2", "time": "12:00", "title": "몽펠리에 마지막 점심 · 카페", "cat": "food", "loc": "Place de la Comédie", "lat": 43.60852, "lng": 3.87946, "fixed": false, "memo": "기념품·간식 마지막 쇼핑" },
+        { "id": "d14-3", "time": "16:28", "title": "몽펠리에 생로슈 → 바르셀로나 산츠 (직통)", "cat": "move", "loc": "Renfe AVE / SNCF TGV · 2h 55m", "lat": 43.60474, "lng": 3.88069, "fixed": true, "memo": "19:23 바르셀로나 산츠 도착 예정 (예매 편명에 맞춰 수정)" }
+      ]
+    }
+  ]
+}

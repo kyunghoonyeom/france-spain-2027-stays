@@ -1,0 +1,20 @@
+{
+  "name": "우리 가족 남프랑스·바르셀로나 2027",
+  "short_name": "FS 2027",
+  "description": "2027년 1월 성인 5명 남프랑스·바르셀로나 13박 14일 가족 여행 플래너",
+  "start_url": "./#today",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f1f1ed",
+  "theme_color": "#2a5687",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
