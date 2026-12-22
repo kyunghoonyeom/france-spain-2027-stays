@@ -384,11 +384,20 @@ select {
 }
 
 .tab-panels {
-  display: grid;
+  display: block;
 }
 
-.tab-panel {
-  grid-area: 1 / 1;
+.tab-panel[hidden] {
+  pointer-events: none;
+  height: 0;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.tab-panel:not([hidden]) {
+  position: relative;
+  z-index: 1;
 }
 
 .city-alert {
