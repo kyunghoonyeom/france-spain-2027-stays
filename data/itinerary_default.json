@@ -11,7 +11,7 @@
       "weather": "평균 6–13°C · 맑거나 구름 조금",
       "items": [
         { "id": "d1-1", "time": "14:00", "title": "바르셀로나 도착 · 산츠역 이동", "cat": "move", "loc": "BCN 공항 → Barcelona-Sants", "lat": 41.37909, "lng": 2.14011, "fixed": true, "memo": "택시 또는 공항버스 이용 (5인 대형 짐 시 택시 2대 권장)" },
-        { "id": "d1-2", "time": "15:00", "title": "숙소 체크인 및 짐 보관", "cat": "stay", "loc": "선택 숙소 기준", "isCityStay": true, "fixed": true, "memo": "체크인 전이면 리셉션·호스트 짐 보관 요청" },
+        { "id": "d1-2", "time": "16:00", "title": "숙소 체크인 (Arrivo Apartments · 예약 확정)", "cat": "stay", "loc": "선택 숙소 기준", "isCityStay": true, "fixed": true, "memo": "Booking.com 확정 · 무료취소 1/14 23:59(CET) 전 · €344.44 + 도시세 €83.60 (4명 예약 → 5인 숙박·도시세 확인 필요)" },
         { "id": "d1-3", "time": "16:30", "title": "에스파냐 광장 · 몬주익 언덕 일몰 산책", "cat": "spot", "loc": "Plaça d'Espanya", "lat": 41.37509, "lng": 2.14908, "fixed": false, "memo": "1월 일몰이 빠르므로 해 지기 전 아레나 전망대 추천" },
         { "id": "d1-4", "time": "19:00", "title": "가족 첫 저녁 · 타파스 & 빠에야", "cat": "food", "loc": "Sants / Eixample 인근", "lat": 41.3785, "lng": 2.1445, "fixed": false, "memo": "스페인은 저녁 19:30~20:00 오픈 식당이 많음" }
       ]
@@ -40,9 +40,9 @@
       "sunset": "17:27",
       "weather": "평균 0–7°C · 방한 외투 필수",
       "items": [
-        { "id": "d3-1", "time": "08:14", "title": "바르셀로나 산츠역 → 리옹 파르디외역 (AVE)", "cat": "move", "loc": "Renfe AVE 09737 · 직통 5h 6m", "lat": 41.37909, "lng": 2.14011, "fixed": true, "memo": "07:40까지 역 도착, 여권·QR 티켓 준비" },
+        { "id": "d3-1", "time": "08:14", "title": "바르셀로나 산츠역 → 리옹 파르디외역 (AVE · 예약 확정)", "cat": "move", "loc": "Renfe AVE · 직통 5h 6m", "lat": 41.37909, "lng": 2.14011, "fixed": true, "memo": "예약 확정 (5인 €221.25) · 07:40까지 역 도착, 여권·QR 티켓 준비" },
         { "id": "d3-2", "time": "13:20", "title": "리옹 파르디외역 도착 · 숙소 이동", "cat": "move", "loc": "Lyon Part-Dieu", "lat": 45.76056, "lng": 4.85942, "fixed": true, "memo": "Sirha Lyon 박람회 직전 주간이라 시내 혼잡 확인" },
-        { "id": "d3-3", "time": "15:00", "title": "리옹 숙소 체크인", "cat": "stay", "loc": "선택 숙소 기준", "isCityStay": true, "fixed": true, "memo": "난방 작동·엘리베이터·3침대 세팅 확인" },
+        { "id": "d3-3", "time": "15:00", "title": "리옹 숙소 체크인 (LUGDUN'HOME · 예약 확정)", "cat": "stay", "loc": "선택 숙소 기준", "isCityStay": true, "fixed": true, "memo": "Airbnb 확정 · 무료취소 1/14 15:00 전 · $610.71 (1/6 결제 예정) · 체크아웃 1/22 12:00" },
         { "id": "d3-4", "time": "16:30", "title": "테로 광장 · 프레스킬 산책", "cat": "spot", "loc": "Place des Terreaux", "lat": 45.76765, "lng": 4.83349, "fixed": false, "memo": "리옹 미술관 외관·시청·오페라 하우스 야경" },
         { "id": "d3-5", "time": "19:00", "title": "리옹 전통 부숑(Bouchon) 저녁", "cat": "food", "loc": "Presqu'île / Vieux Lyon", "lat": 45.7646, "lng": 4.8286, "fixed": false, "memo": "5인 테이블 사전 예약 권장" }
       ]
@@ -57,7 +57,7 @@
       "weather": "평균 0–7°C · 실내 박물관 병행",
       "items": [
         { "id": "d4-1", "time": "09:30", "title": "푸르비에르 대성당 · 전망대 (푸니쿨라)", "cat": "spot", "loc": "Basilique Notre-Dame de Fourvière", "lat": 45.76233, "lng": 4.82246, "fixed": false, "memo": "경사 구간은 케이블카(푸니쿨라) 이용해 편하게 이동" },
-        { "id": "d4-2", "time": "12:00", "title": "폴 보퀴즈 시장 점심 · 미식 구경", "cat": "food", "loc": "Halles de Lyon Paul Bocuse", "lat": 45.7631, "lng": 4.8505, "fixed": false, "memo": "치즈·샤퀴테리·해산물·디저트 구경하기 좋음" },
+        { "id": "d4-2", "time": "12:30", "title": "La Mère Brazier 점심 (예약 확정 · 5명)", "cat": "food", "loc": "12, rue Royale, 69001 Lyon", "lat": 45.7703, "lng": 4.8357, "fixed": true, "memo": "미슐랭 레스토랑 예약 확정 · 48시간 전 무료취소 (노쇼·늦은 취소 시 €500)" },
         { "id": "d4-3", "time": "14:30", "title": "벨쿠르 광장 · 리옹 구시가지 트라불", "cat": "spot", "loc": "Place Bellecour", "lat": 45.75781, "lng": 4.83201, "fixed": false, "memo": "손강변 평지 산책 코스" },
         { "id": "d4-4", "time": "19:00", "title": "저녁 식사 & 리옹 야경 감상", "cat": "food", "loc": "Presqu'île", "lat": 45.7618, "lng": 4.8355, "fixed": false, "memo": "저녁 후 강변 조명 산책" }
       ]
@@ -86,7 +86,7 @@
       "sunset": "17:38",
       "weather": "평균 4–12°C · 바닷바람 주의",
       "items": [
-        { "id": "d6-1", "time": "10:00", "title": "리옹 파르디외 → 마르세유 생샤를 (TGV)", "cat": "move", "loc": "TGV INOUI / OUIGO · 약 1h 40m", "lat": 43.3027, "lng": 5.38067, "fixed": true, "memo": "오전~낮 매시간 직통 운행, 예약 확정 시간으로 수정" },
+        { "id": "d6-1", "time": "10:40", "title": "리옹 파르디외 → 마르세유 생샤를 (TGV 12510 · 예약 확정)", "cat": "move", "loc": "SNCF TGV 12510 · 2등석", "lat": 43.3027, "lng": 5.38067, "fixed": true, "memo": "예약 확정 (5인 €170.00) · 출발 2분 전 플랫폼 마감, 여권·수하물 라벨 준비" },
         { "id": "d6-2", "time": "13:00", "title": "마르세유 숙소 체크인", "cat": "stay", "loc": "선택 숙소 기준", "isCityStay": true, "fixed": true, "memo": "구항구 접근성 및 야간 소음 차단 확인" },
         { "id": "d6-3", "time": "15:00", "title": "구항구(Vieux-Port) · 파니에 지구 산책", "cat": "spot", "loc": "Vieux-Port de Marseille", "lat": 43.2951, "lng": 5.37444, "fixed": false, "memo": "어시장·올드포트 항구뷰와 일몰 감상" },
         { "id": "d6-4", "time": "19:00", "title": "부야베스(Bouillabaisse) 저녁 식사", "cat": "food", "loc": "Vieux-Port 인근", "lat": 43.2943, "lng": 5.3731, "fixed": false, "memo": "5인 예약 권장 (대표 전통 식당은 며칠 전 예약)" }
@@ -203,9 +203,9 @@
       "sunset": "17:50",
       "weather": "이동일 · 체크아웃 후 짐 보관",
       "items": [
-        { "id": "d14-1", "time": "10:00", "title": "체크아웃 및 5인 짐 보관", "cat": "check", "loc": "몽펠리에 숙소 / 역 근처", "isCityStay": true, "fixed": true, "memo": "오후 열차 전까지 짐 보관 위치 미리 확정" },
-        { "id": "d14-2", "time": "12:00", "title": "몽펠리에 마지막 점심 · 카페", "cat": "food", "loc": "Place de la Comédie", "lat": 43.60852, "lng": 3.87946, "fixed": false, "memo": "기념품·간식 마지막 쇼핑" },
-        { "id": "d14-3", "time": "16:28", "title": "몽펠리에 생로슈 → 바르셀로나 산츠 (직통)", "cat": "move", "loc": "Renfe AVE / SNCF TGV · 2h 55m", "lat": 43.60474, "lng": 3.88069, "fixed": true, "memo": "19:23 바르셀로나 산츠 도착 예정 (예매 편명에 맞춰 수정)" }
+        { "id": "d14-1", "time": "08:30", "title": "체크아웃 및 몽펠리에 생로크역 이동", "cat": "check", "loc": "몽펠리에 숙소 → Montpellier Saint-Roch", "isCityStay": true, "fixed": true, "memo": "09:34 열차 탑승 전 30분 전 역 도착 권장" },
+        { "id": "d14-2", "time": "09:34", "title": "몽펠리에 생로슈 → 바르셀로나 산츠 (AVE 09730 · 예약 확정)", "cat": "move", "loc": "Renfe AVE 09730 · 직통 3h 2m", "lat": 43.60474, "lng": 3.88069, "fixed": true, "memo": "예약 확정 (5인 €156.40) · 12:36 바르셀로나 산츠 도착 예정" },
+        { "id": "d14-3", "time": "16:00", "title": "바르셀로나 숙소 체크인 (Homealia 아파트 · 1/30~2/3 예약 확정)", "cat": "stay", "loc": "바르셀로나 에이샴플라 (Passeig de Sant Joan 인근)", "lat": 41.3965, "lng": 2.1743, "fixed": true, "memo": "Airbnb 5인 확정 · 체크아웃 2/3(수) 11:00 · 12:36 도착 후 16:00 전까지 짐 보관·점심 계획 확인" }
       ]
     }
   ]

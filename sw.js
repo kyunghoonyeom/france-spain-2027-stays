@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fs2027-family-v2';
+const CACHE_NAME = 'fs2027-family-v3';
 const APP_SHELL = [
   './',
   './index.html',

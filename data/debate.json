@@ -54,7 +54,7 @@
         "label": "A안 · 100% 예약가능·전원 무료취소 최적 (약 €3,581 / Genius3 적용 시 €3,363)",
         "picks": {
           "barcelona": "bcn-arrivo",
-          "lyon": "lyo-ab-florian",
+          "lyon": "lyo-ab-lugdun",
           "marseille": "mrs-balcon",
           "avignon": "avn-ab-villa465",
           "montpellier": "mpl-oceania"
@@ -189,10 +189,10 @@
           "source": "신규 발굴",
           "platform": "Booking.com",
           "type": "3BR 아파트",
-          "livePrice": "Genius3 ₩827,628(≈€552~€580) · 일반 €770(1/15전 무료취소)",
+          "livePrice": "예약 확정 €428.04 (€344.44 + 도시세 €83.60 · 1/14전 무료취소)",
           "location": "산츠~에이샴플라 / 산츠역 450m (도보 6분 · Tarragona역 앞)",
           "specs": "80㎡ 3BR(싱글1+싱글2+더블1, 소파베드 0) · 1BA+화장실1 · 엘리베이터 O · 폰 앱 심야체크인(01:00) · 라커룸 · 평점 8.9(1,498)",
-          "checkNote": "★바르셀로나 1위 역전!★ Genius3 모바일 특가 ₩827,628(세금포함, 환불불가) · 일반 무료취소(1/15전) €770 · 산츠역 6분 · 3BR 정식침대 4개(소파베드 0) · 2채 남음",
+          "checkNote": "★예약 확정(Booking.com)★ 무료취소 1/14 23:59(CET) 전 · €344.44 + 도시세 €83.60 (총 €428.04) · 주의: 현재 '4 adults'로 예약됨 → 5인 숙박 및 추가 도시세 사전 확인 필요",
           "url": "https://www.booking.com/hotel/es/arrivo-stay.en-gb.html?checkin=2027-01-17&checkout=2027-01-19&group_adults=5&no_rooms=1&selected_currency=EUR",
           "scores": {
             "senior": 88,
@@ -326,10 +326,10 @@
           "source": "Airbnb MCP 실시간",
           "platform": "Airbnb",
           "type": "프레스킬 아파트",
-          "livePrice": "실시간 €554 (3박)",
+          "livePrice": "예약 확정 $610.71 (3박 · 1/14전 무료취소)",
           "location": "프레스킬 / 테로 광장·손강변 0.52km (부숑 미식 도보권)",
           "specs": "2BR(1개는 천고 1.5m 메자닌 더블) + 거실 17cm 매트리스 소파베드 · 1BA · 엘리베이터(132cm+) · 짐보관 · 평점 4.91(455)",
-          "checkNote": "Sirha €554 파격가(€672 절약)! 단 메자닌 천고 1.5m + 소파베드 + 욕실 1개 타협 가능 여부 가족 합의 필수",
+          "checkNote": "★예약 확정(Airbnb)★ 성인 5명 · 체크인 1/19 15:00~ / 체크아웃 1/22 ~12:00 · 1/14 15:00 전 무료취소 · 2027-01-06 결제 예정",
           "url": "https://www.airbnb.com/rooms/10891999?check_in=2027-01-19&check_out=2027-01-22&adults=5",
           "scores": {
             "senior": 68,
